@@ -1,0 +1,17 @@
+**/out/
+**/build/
+**/target/
+**/__pycache__/
+*.pyc
+*.apk
+*.dex
+*.class
+*.o
+*.a
+*.so
+*.jks
+*.keystore
+.idea/
+.gradle/
+.DS_Store
+local.properties

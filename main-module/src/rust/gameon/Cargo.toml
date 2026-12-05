@@ -1,0 +1,13 @@
+[package]
+name = "gameon"
+version = "8.7.0"
+edition = "2021"
+authors = ["kaminarich"]
+description = "RaiRin game mode launcher"
+
+[[bin]]
+name = "gameon"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

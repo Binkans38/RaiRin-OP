@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/APKTOOL_RENAMED_0x7f0800a2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/APKTOOL_RENAMED_0x7f060303" android:layout_marginTop="6.0dp" android:layout_marginRight="@dimen/APKTOOL_RENAMED_0x7f060303" android:layout_marginBottom="6.0dp" android:foreground="?android:selectableItemBackground" app:APKTOOL_RENAMED_0x7f030095="@android:color/transparent" app:APKTOOL_RENAMED_0x7f030096="@dimen/APKTOOL_RENAMED_0x7f060309" app:APKTOOL_RENAMED_0x7f030097="0.0dp" app:APKTOOL_RENAMED_0x7f03009a="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/APKTOOL_RENAMED_0x7f07008d" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/APKTOOL_RENAMED_0x7f0802e0" android:background="@color/APKTOOL_RENAMED_0x7f05031b" android:layout_width="@dimen/APKTOOL_RENAMED_0x7f06030f" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="vertical" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.cardview.widget.CardView android:layout_width="@dimen/APKTOOL_RENAMED_0x7f060310" android:layout_height="@dimen/APKTOOL_RENAMED_0x7f060310" app:APKTOOL_RENAMED_0x7f030095="#22ffffff" app:APKTOOL_RENAMED_0x7f030096="12.0dp" app:APKTOOL_RENAMED_0x7f030097="0.0dp">
+                <ImageView android:id="@id/APKTOOL_RENAMED_0x7f080155" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/APKTOOL_RENAMED_0x7f0d0000" android:contentDescription="@string/APKTOOL_RENAMED_0x7f100113" />
+            </androidx.cardview.widget.CardView>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+                <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050329" android:ellipsize="end" android:id="@id/APKTOOL_RENAMED_0x7f0802b5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="App Name" android:maxLines="1" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp">
+                    <TextView android:textSize="11.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:id="@id/APKTOOL_RENAMED_0x7f080297" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="dd MMM yyyy, HH:mm" />
+                    <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f05031b" android:id="@id/APKTOOL_RENAMED_0x7f0802b1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DEFAULT" android:layout_marginStart="8.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f05032a" android:id="@id/APKTOOL_RENAMED_0x7f08029a" android:background="@drawable/APKTOOL_RENAMED_0x7f070088" android:paddingLeft="9.0dp" android:paddingTop="4.0dp" android:paddingRight="9.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" />
+        </LinearLayout>
+        <com.rairin.booster.SparklineView android:id="@id/APKTOOL_RENAMED_0x7f08023b" android:layout_width="match_parent" android:layout_height="@dimen/APKTOOL_RENAMED_0x7f060311" android:layout_marginTop="10.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:weightSum="4.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AVG" />
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050310" android:id="@id/APKTOOL_RENAMED_0x7f080290" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="60 FPS" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1% LOW" />
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f05032a" android:id="@id/APKTOOL_RENAMED_0x7f0802ad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PEAK" />
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050326" android:id="@id/APKTOOL_RENAMED_0x7f080291" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.0°C" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="STABILITY" />
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f05032a" android:id="@id/APKTOOL_RENAMED_0x7f0802b9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="APKTOOL_RENAMED_0x7f060000">24.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060001">80.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060002">64.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060003">8.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060004">8.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060017">580.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f06004e">16.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060050">20.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f06007b">320.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f06007e">0.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060080">2.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060082">24.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060083">576.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060084">320.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f060087">@dimen/APKTOOL_RENAMED_0x7f060086</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f06008a">160.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f06023e">64.0dp</dimen>
+    <dimen name="APKTOOL_RENAMED_0x7f0602e9">64.0dp</dimen>
+</resources>

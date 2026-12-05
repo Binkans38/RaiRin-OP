@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/APKTOOL_RENAMED_0x7f0800a3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" app:APKTOOL_RENAMED_0x7f030095="@android:color/transparent" app:APKTOOL_RENAMED_0x7f030096="@dimen/APKTOOL_RENAMED_0x7f060309" app:APKTOOL_RENAMED_0x7f030097="0.0dp" app:APKTOOL_RENAMED_0x7f03009a="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/APKTOOL_RENAMED_0x7f07008d" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="vertical" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f100060" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:weightSum="4.0">
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="AVG FPS" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:id="@id/APKTOOL_RENAMED_0x7f0802cb" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="MIN FPS" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:id="@id/APKTOOL_RENAMED_0x7f0802d3" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="MAX FPS" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:id="@id/APKTOOL_RENAMED_0x7f0802d0" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="MEDIAN" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:id="@id/APKTOOL_RENAMED_0x7f0802d2" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+        </LinearLayout>
+        <View style="@style/APKTOOL_RENAMED_0x7f11014a" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="4.0">
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="1% LOW" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:id="@id/APKTOOL_RENAMED_0x7f0802cf" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="0.1% LOW" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:id="@id/APKTOOL_RENAMED_0x7f0802ce" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="STABILITY" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:id="@id/APKTOOL_RENAMED_0x7f0802d6" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="TARGET" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:id="@id/APKTOOL_RENAMED_0x7f0802db" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+        </LinearLayout>
+        <View style="@style/APKTOOL_RENAMED_0x7f11014a" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="4.0">
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="AVG TEMP" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:textColor="@color/APKTOOL_RENAMED_0x7f050326" android:id="@id/APKTOOL_RENAMED_0x7f0802cc" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="MIN TEMP" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:textColor="@color/APKTOOL_RENAMED_0x7f050326" android:id="@id/APKTOOL_RENAMED_0x7f0802d4" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="MAX TEMP" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:textColor="@color/APKTOOL_RENAMED_0x7f050326" android:id="@id/APKTOOL_RENAMED_0x7f0802d1" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+            <LinearLayout style="@style/APKTOOL_RENAMED_0x7f110149">
+                <TextView android:text="TEMP RISE" style="@style/APKTOOL_RENAMED_0x7f11014b" />
+                <TextView android:textColor="@color/APKTOOL_RENAMED_0x7f050326" android:id="@id/APKTOOL_RENAMED_0x7f0802dc" style="@style/APKTOOL_RENAMED_0x7f11014c" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

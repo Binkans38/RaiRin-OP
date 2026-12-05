@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="APKTOOL_RENAMED_0x7f050058">#ff3b30</color>
+    <color name="APKTOOL_RENAMED_0x7f050059">#b2330f</color>
+    <color name="APKTOOL_RENAMED_0x7f05005a">#f4643a</color>
+    <color name="APKTOOL_RENAMED_0x7f05005b">#171c23</color>
+    <color name="APKTOOL_RENAMED_0x7f05005c">#252b33</color>
+    <color name="APKTOOL_RENAMED_0x7f05005d">#68717c</color>
+    <color name="APKTOOL_RENAMED_0x7f05005e">#14ffffff</color>
+    <color name="APKTOOL_RENAMED_0x7f05005f">#a9b0b7</color>
+    <color name="APKTOOL_RENAMED_0x7f050060">#ffffff</color>
+    <color name="APKTOOL_RENAMED_0x7f050061">#38e7edf3</color>
+    <color name="APKTOOL_RENAMED_0x7f050062">#6605090e</color>
+    <color name="APKTOOL_RENAMED_0x7f050063">#26c2ccd6</color>
+    <color name="APKTOOL_RENAMED_0x7f050064">#32d74b</color>
+    <color name="APKTOOL_RENAMED_0x7f050065">#292f37</color>
+    <color name="APKTOOL_RENAMED_0x7f050066">#363d46</color>
+    <color name="APKTOOL_RENAMED_0x7f050067">#f0ede7</color>
+    <color name="APKTOOL_RENAMED_0x7f050068">#80000000</color>
+    <color name="APKTOOL_RENAMED_0x7f050069">#ff6a6a</color>
+    <color name="APKTOOL_RENAMED_0x7f05006a">#252c34</color>
+    <color name="APKTOOL_RENAMED_0x7f05006b">#191e25</color>
+    <color name="APKTOOL_RENAMED_0x7f050072">#0c1a2c</color>
+    <color name="APKTOOL_RENAMED_0x7f050073">#14ffffff</color>
+    <color name="APKTOOL_RENAMED_0x7f050074">#33ffffff</color>
+    <color name="APKTOOL_RENAMED_0x7f050075">#664d8dff</color>
+    <color name="APKTOOL_RENAMED_0x7f050076">#59ff5c93</color>
+    <color name="APKTOOL_RENAMED_0x7f050077">#4d2de3b8</color>
+    <color name="APKTOOL_RENAMED_0x7f050078">#33ffb86b</color>
+    <color name="APKTOOL_RENAMED_0x7f050079">#07101c</color>
+</resources>

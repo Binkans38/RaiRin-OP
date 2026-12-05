@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_RENAMED_0x7f110032" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Menu" />
+    <style name="APKTOOL_RENAMED_0x7f11003c" parent="@android:style/TextAppearance.Material.Widget.Button.Inverse" />
+    <style name="APKTOOL_RENAMED_0x7f11004b" parent="@style/APKTOOL_RENAMED_0x7f1100ab" />
+    <style name="APKTOOL_RENAMED_0x7f110052" parent="@style/APKTOOL_RENAMED_0x7f1100ac" />
+    <style name="APKTOOL_RENAMED_0x7f1100ab" parent="@style/APKTOOL_RENAMED_0x7f1100a9">
+        <item name="APKTOOL_RENAMED_0x7f030003">?android:actionBarItemBackground</item>
+        <item name="APKTOOL_RENAMED_0x7f030010">?android:actionMenuTextAppearance</item>
+        <item name="APKTOOL_RENAMED_0x7f030011">?android:actionMenuTextColor</item>
+        <item name="APKTOOL_RENAMED_0x7f030021">?android:actionOverflowButtonStyle</item>
+        <item name="APKTOOL_RENAMED_0x7f030143">@drawable/APKTOOL_RENAMED_0x7f07003a</item>
+        <item name="APKTOOL_RENAMED_0x7f030381">?android:ratingBarStyleIndicator</item>
+        <item name="APKTOOL_RENAMED_0x7f030382">?android:ratingBarStyleSmall</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100ac" parent="@style/APKTOOL_RENAMED_0x7f1100aa">
+        <item name="APKTOOL_RENAMED_0x7f030003">?android:actionBarItemBackground</item>
+        <item name="APKTOOL_RENAMED_0x7f030010">?android:actionMenuTextAppearance</item>
+        <item name="APKTOOL_RENAMED_0x7f030011">?android:actionMenuTextColor</item>
+        <item name="APKTOOL_RENAMED_0x7f030021">?android:actionOverflowButtonStyle</item>
+        <item name="APKTOOL_RENAMED_0x7f030143">@drawable/APKTOOL_RENAMED_0x7f07003a</item>
+        <item name="APKTOOL_RENAMED_0x7f030381">?android:ratingBarStyleIndicator</item>
+        <item name="APKTOOL_RENAMED_0x7f030382">?android:ratingBarStyleSmall</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100c5" parent="@android:style/Widget.Material.ActionButton.Overflow" />
+    <style name="APKTOOL_RENAMED_0x7f1100cb" parent="@android:style/Widget.Material.Button.Borderless.Colored" />
+    <style name="APKTOOL_RENAMED_0x7f1100cd" parent="@android:style/Widget.Material.Button.Colored">
+        <item name="android:textAppearance">@style/APKTOOL_RENAMED_0x7f1101c1</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100d7" parent="@android:style/Widget.Material.EditText">
+        <item name="android:breakStrategy">simple</item>
+        <item name="android:hyphenationFrequency">none</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100ec" parent="@android:style/Widget.Material.RatingBar.Indicator" />
+    <style name="APKTOOL_RENAMED_0x7f1100ed" parent="@android:style/Widget.Material.RatingBar.Small" />
+    <style name="APKTOOL_RENAMED_0x7f1100f3" parent="@android:style/Widget.Material.Spinner.Underlined" />
+    <style name="APKTOOL_RENAMED_0x7f1100f4" parent="@android:style/Widget.Material.TextView">
+        <item name="android:breakStrategy">high_quality</item>
+        <item name="android:hyphenationFrequency">none</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f11011b" parent="@style/APKTOOL_RENAMED_0x7f110010">
+        <item name="APKTOOL_RENAMED_0x7f030095">?android:colorBackgroundFloating</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110277" parent="@style/APKTOOL_RENAMED_0x7f11023b">
+        <item name="android:windowBackground">@color/APKTOOL_RENAMED_0x7f0502f6</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/APKTOOL_RENAMED_0x7f0502f6</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="APKTOOL_RENAMED_0x7f0300fb">@android:color/white</item>
+        <item name="APKTOOL_RENAMED_0x7f030104">@color/APKTOOL_RENAMED_0x7f0502fe</item>
+        <item name="APKTOOL_RENAMED_0x7f03010b">@color/APKTOOL_RENAMED_0x7f0502fa</item>
+        <item name="APKTOOL_RENAMED_0x7f03010d">@color/APKTOOL_RENAMED_0x7f0502f3</item>
+        <item name="APKTOOL_RENAMED_0x7f030115">@color/APKTOOL_RENAMED_0x7f0502f4</item>
+        <item name="APKTOOL_RENAMED_0x7f03011a">@color/APKTOOL_RENAMED_0x7f0502fc</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110289" parent="@style/APKTOOL_RENAMED_0x7f11007b">
+        <item name="APKTOOL_RENAMED_0x7f0300f3">@color/APKTOOL_RENAMED_0x7f05020f</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1102bd" parent="@style/APKTOOL_RENAMED_0x7f11007f">
+        <item name="APKTOOL_RENAMED_0x7f0300f3">@color/APKTOOL_RENAMED_0x7f05020f</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110342" parent="@style/APKTOOL_RENAMED_0x7f1100f9">
+        <item name="APKTOOL_RENAMED_0x7f030044">@drawable/APKTOOL_RENAMED_0x7f0700d5</item>
+        <item name="APKTOOL_RENAMED_0x7f03004b">@drawable/APKTOOL_RENAMED_0x7f0700d5</item>
+        <item name="APKTOOL_RENAMED_0x7f03004c">@drawable/APKTOOL_RENAMED_0x7f0700d5</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110343" parent="@style/APKTOOL_RENAMED_0x7f1100fa">
+        <item name="APKTOOL_RENAMED_0x7f030044">@drawable/APKTOOL_RENAMED_0x7f0700d5</item>
+        <item name="APKTOOL_RENAMED_0x7f03004b">@drawable/APKTOOL_RENAMED_0x7f0700d5</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f11037b" parent="@style/APKTOOL_RENAMED_0x7f1100ff">
+        <item name="android:background">@drawable/APKTOOL_RENAMED_0x7f0700db</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f11037d" parent="@style/APKTOOL_RENAMED_0x7f110100">
+        <item name="android:background">@drawable/APKTOOL_RENAMED_0x7f0700da</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f11037e" parent="@style/APKTOOL_RENAMED_0x7f110101">
+        <item name="android:background">@drawable/APKTOOL_RENAMED_0x7f0700db</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110394" parent="@style/APKTOOL_RENAMED_0x7f110107">
+        <item name="APKTOOL_RENAMED_0x7f030044">@drawable/APKTOOL_RENAMED_0x7f0700d5</item>
+        <item name="APKTOOL_RENAMED_0x7f03004b">@drawable/APKTOOL_RENAMED_0x7f0700d5</item>
+        <item name="APKTOOL_RENAMED_0x7f03004c">@drawable/APKTOOL_RENAMED_0x7f0700d5</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1103d1" parent="@style/APKTOOL_RENAMED_0x7f11010b">
+        <item name="android:background">@drawable/APKTOOL_RENAMED_0x7f0700df</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110439" parent="@style/APKTOOL_RENAMED_0x7f110113">
+        <item name="android:popupBackground">?APKTOOL_RENAMED_0x7f03036d</item>
+        <item name="android:popupElevation">8.0dp</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f11043a" parent="@style/APKTOOL_RENAMED_0x7f110114">
+        <item name="android:popupBackground">?APKTOOL_RENAMED_0x7f03036d</item>
+        <item name="android:popupElevation">8.0dp</item>
+    </style>
+</resources>

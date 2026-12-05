@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_enabled="false" android:color="?APKTOOL_RENAMED_0x7f03011a" />
+    <item android:color="?APKTOOL_RENAMED_0x7f0300f9" app:APKTOOL_RENAMED_0x7f0303f2="true" />
+    <item android:color="?APKTOOL_RENAMED_0x7f0300fb" app:APKTOOL_RENAMED_0x7f0303f3="true" />
+    <item android:state_checked="true" android:color="?APKTOOL_RENAMED_0x7f0300fb" />
+    <item android:state_checked="false" android:color="?APKTOOL_RENAMED_0x7f0300fb" />
+</selector>

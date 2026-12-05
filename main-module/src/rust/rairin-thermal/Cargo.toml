@@ -1,0 +1,16 @@
+[package]
+name = "rairin-thermal"
+version = "8.7.0"
+edition = "2021"
+authors = ["kaminarich"]
+description = "RaiRin thermal management daemon"
+
+[dependencies]
+ 
+
+[[bin]]
+name = "RaiRin-thermal"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

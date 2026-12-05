@@ -1,0 +1,13 @@
+[package]
+name = "engine-backup"
+version = "8.7.0"
+edition = "2021"
+authors = ["kaminarich"]
+description = "RaiRin engine supervisor"
+
+[[bin]]
+name = "Engine-backup"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

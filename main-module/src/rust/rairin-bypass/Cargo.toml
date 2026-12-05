@@ -1,0 +1,13 @@
+[package]
+name = "rairin-bypass"
+version = "8.7.0"
+edition = "2021"
+authors = ["kaminarich"]
+description = "RaiRin charging control daemon"
+
+[[bin]]
+name = "RaiRin-bypass"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

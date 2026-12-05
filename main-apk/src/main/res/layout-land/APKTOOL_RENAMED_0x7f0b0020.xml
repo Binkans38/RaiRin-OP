@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/APKTOOL_RENAMED_0x7f0801f0" android:background="@color/APKTOOL_RENAMED_0x7f05030f" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/APKTOOL_RENAMED_0x7f080164" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/APKTOOL_RENAMED_0x7f07007d" android:scaleType="centerCrop" android:contentDescription="@null" android:alpha="0.28" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/APKTOOL_RENAMED_0x7f0b0039" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <ScrollView android:scrollbars="none" android:layout_width="0.0dp" android:layout_height="match_parent" android:fillViewport="true" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/APKTOOL_RENAMED_0x7f060303" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/APKTOOL_RENAMED_0x7f060303" android:paddingEnd="8.0dp">
+                    <include layout="@layout/APKTOOL_RENAMED_0x7f0b003b" />
+                    <include layout="@layout/APKTOOL_RENAMED_0x7f0b0037" />
+                    <include layout="@layout/APKTOOL_RENAMED_0x7f0b0036" />
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView android:scrollbars="none" android:layout_width="0.0dp" android:layout_height="match_parent" android:fillViewport="true" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/APKTOOL_RENAMED_0x7f060303" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="8.0dp" android:paddingEnd="@dimen/APKTOOL_RENAMED_0x7f060303">
+                    <include layout="@layout/APKTOOL_RENAMED_0x7f0b0038" />
+                    <include layout="@layout/APKTOOL_RENAMED_0x7f0b003a" />
+                </LinearLayout>
+            </ScrollView>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/APKTOOL_RENAMED_0x7f08009e" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" app:APKTOOL_RENAMED_0x7f030095="@android:color/transparent" app:APKTOOL_RENAMED_0x7f030096="@dimen/APKTOOL_RENAMED_0x7f060309" app:APKTOOL_RENAMED_0x7f030097="0.0dp" app:APKTOOL_RENAMED_0x7f03009a="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/APKTOOL_RENAMED_0x7f07008d" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="vertical" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:id="@id/APKTOOL_RENAMED_0x7f0802a3" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f10005d" android:layout_weight="1.0" />
+            <TextView android:textSize="9.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:id="@id/APKTOOL_RENAMED_0x7f0802a1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f10005c" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="@dimen/APKTOOL_RENAMED_0x7f060302" android:layout_marginTop="8.0dp">
+            <com.rairin.booster.FpsGraphView android:id="@id/APKTOOL_RENAMED_0x7f08011d" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:layout_gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f0802a2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f10005e" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

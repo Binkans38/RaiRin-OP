@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.rairin.booster.FpsHandleView android:gravity="center" android:paddingLeft="10.0dp" android:paddingTop="6.0dp" android:paddingRight="10.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="52.0dp" android:minHeight="52.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f0802a4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:includeFontPadding="false" android:shadowColor="#cc000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="3.0" />
+        <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="#b3ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="FPS" android:includeFontPadding="false" />
+    </LinearLayout>
+</com.rairin.booster.FpsHandleView>

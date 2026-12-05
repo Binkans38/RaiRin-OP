@@ -1,0 +1,13 @@
+[package]
+name = "mini-backup"
+version = "8.7.0"
+edition = "2021"
+authors = ["kaminarich"]
+description = "RaiRin CPU state backup helper"
+
+[[bin]]
+name = "mini-backup"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

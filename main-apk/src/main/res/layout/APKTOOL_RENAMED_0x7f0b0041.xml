@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/APKTOOL_RENAMED_0x7f0800a5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/APKTOOL_RENAMED_0x7f060303" android:layout_marginTop="4.0dp" android:layout_marginRight="@dimen/APKTOOL_RENAMED_0x7f060303" android:layout_marginBottom="8.0dp" app:APKTOOL_RENAMED_0x7f030095="@android:color/transparent" app:APKTOOL_RENAMED_0x7f030096="@dimen/APKTOOL_RENAMED_0x7f060309" app:APKTOOL_RENAMED_0x7f030097="0.0dp" app:APKTOOL_RENAMED_0x7f03009a="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/APKTOOL_RENAMED_0x7f07008d" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="4.0">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050329" android:id="@id/APKTOOL_RENAMED_0x7f0802da" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100112" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050329" android:id="@id/APKTOOL_RENAMED_0x7f0802d9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0m" />
+            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100111" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050310" android:id="@id/APKTOOL_RENAMED_0x7f0802d7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/APKTOOL_RENAMED_0x7f10010f" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050326" android:id="@id/APKTOOL_RENAMED_0x7f0802d8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100110" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

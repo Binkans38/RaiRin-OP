@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/APKTOOL_RENAMED_0x7f080285" android:background="#00000000" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="left|top" android:id="@id/APKTOOL_RENAMED_0x7f0800de" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" android:layout_marginStart="20.0dp" app:APKTOOL_RENAMED_0x7f030095="@android:color/transparent" app:APKTOOL_RENAMED_0x7f030096="22.0dp" app:APKTOOL_RENAMED_0x7f030097="0.0dp" app:APKTOOL_RENAMED_0x7f03009a="false">
+        <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f080176" android:background="#e60a0a0a" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/APKTOOL_RENAMED_0x7f080223" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="48.0dp" android:layout_height="match_parent" android:layout_marginRight="8.0dp">
+                <FrameLayout android:id="@id/APKTOOL_RENAMED_0x7f0801b4" android:background="@drawable/APKTOOL_RENAMED_0x7f070085" android:focusable="true" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp">
+                    <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f080143" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700ca" android:tint="#ffffff" android:contentDescription="@string/APKTOOL_RENAMED_0x7f10001e" />
+                </FrameLayout>
+                <Space android:layout_width="match_parent" android:layout_height="12.0dp" />
+                <FrameLayout android:id="@id/APKTOOL_RENAMED_0x7f0801b3" android:background="@drawable/APKTOOL_RENAMED_0x7f070084" android:focusable="true" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp">
+                    <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f080142" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700cb" android:tint="#aaaaaa" android:contentDescription="@string/APKTOOL_RENAMED_0x7f10001c" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/APKTOOL_RENAMED_0x7f0801b5" android:background="@drawable/APKTOOL_RENAMED_0x7f070084" android:focusable="true" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp">
+                    <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f080144" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700cc" android:tint="#aaaaaa" android:contentDescription="@string/APKTOOL_RENAMED_0x7f100131" />
+                </FrameLayout>
+                <View android:background="#15888888" android:layout_width="30.0dp" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="6.0dp" />
+                <ScrollView android:scrollbars="none" android:layout_width="40.0dp" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0" android:overScrollMode="never">
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/APKTOOL_RENAMED_0x7f0800ce" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </ScrollView>
+                <FrameLayout android:id="@id/APKTOOL_RENAMED_0x7f080069" android:background="@drawable/APKTOOL_RENAMED_0x7f070084" android:focusable="true" android:clickable="true" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginTop="4.0dp" android:backgroundTint="#333333">
+                    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#aaaaaa" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" />
+                </FrameLayout>
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f080070" android:background="?android:selectableItemBackgroundBorderless" android:layout_width="40.0dp" android:layout_height="40.0dp" android:text="✕" />
+            </LinearLayout>
+            <View android:background="#15888888" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+            <FrameLayout android:layout_width="280.0dp" android:layout_height="360.0dp">
+                <ScrollView android:id="@id/APKTOOL_RENAMED_0x7f0801d0" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical" android:paddingLeft="10.0dp" android:paddingTop="5.0dp" android:paddingRight="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dp">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <ImageView android:id="@id/APKTOOL_RENAMED_0x7f080154" android:layout_width="wrap_content" android:layout_height="40.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700d4" android:scaleType="fitStart" android:adjustViewBounds="true" />
+                                <View android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                                <FrameLayout android:layout_width="20.0dp" android:layout_height="10.0dp" android:layout_marginRight="6.0dp">
+                                    <ImageView android:id="@id/APKTOOL_RENAMED_0x7f08014f" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/APKTOOL_RENAMED_0x7f0700a5" android:scaleType="fitXY" android:tint="#4caf50" />
+                                    <ImageView android:id="@id/APKTOOL_RENAMED_0x7f080150" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/APKTOOL_RENAMED_0x7f0700a6" android:tint="#ffffff" />
+                                </FrameLayout>
+                                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/APKTOOL_RENAMED_0x7f0802bc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00.00" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+                                <TextView android:textSize="10.0sp" android:textColor="#aaaaaa" android:id="@id/APKTOOL_RENAMED_0x7f0802a5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Engine Active" />
+                                <View android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f08008c" android:layout_width="wrap_content" android:layout_height="24.0dp" android:layout_marginRight="8.0dp" />
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f08007b" android:layout_width="wrap_content" android:layout_height="24.0dp" android:layout_marginRight="2.0dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dp">
+                            <RelativeLayout android:layout_width="85.0dp" android:layout_height="85.0dp" android:layout_marginRight="10.0dp">
+                                <com.rairin.booster.GaugeView android:id="@id/APKTOOL_RENAMED_0x7f080121" android:layout_width="match_parent" android:layout_height="match_parent" />
+                                <RelativeLayout android:layout_width="52.0dp" android:layout_height="52.0dp" android:layout_centerInParent="true">
+                                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/APKTOOL_RENAMED_0x7f080294" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.00" android:singleLine="true" android:includeFontPadding="false" />
+                                            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="#aaaaaa" android:id="@id/APKTOOL_RENAMED_0x7f080295" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginBottom="2.0dp" android:text="GHz" android:singleLine="true" android:includeFontPadding="false" />
+                                        </LinearLayout>
+                                        <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="#888888" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CPU" android:singleLine="true" android:includeFontPadding="false" />
+                                    </LinearLayout>
+                                </RelativeLayout>
+                            </RelativeLayout>
+                            <RelativeLayout android:id="@id/APKTOOL_RENAMED_0x7f080123" android:focusable="true" android:clickable="true" android:layout_width="85.0dp" android:layout_height="85.0dp" android:layout_marginLeft="10.0dp" android:contentDescription="Temperature gauge, tap to show GPU load">
+                                <com.rairin.booster.GaugeView android:id="@id/APKTOOL_RENAMED_0x7f080122" android:layout_width="match_parent" android:layout_height="match_parent" />
+                                <RelativeLayout android:layout_width="52.0dp" android:layout_height="52.0dp" android:layout_centerInParent="true">
+                                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/APKTOOL_RENAMED_0x7f0802bd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:singleLine="true" android:includeFontPadding="false" />
+                                            <TextView android:textSize="8.0sp" android:textStyle="bold" android:textColor="#aaaaaa" android:id="@id/APKTOOL_RENAMED_0x7f0802bf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginBottom="2.0dp" android:text="°C" android:singleLine="true" android:includeFontPadding="false" />
+                                        </LinearLayout>
+                                        <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="#888888" android:id="@id/APKTOOL_RENAMED_0x7f0802be" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TEMP" android:singleLine="true" android:includeFontPadding="false" />
+                                    </LinearLayout>
+                                </RelativeLayout>
+                            </RelativeLayout>
+                        </LinearLayout>
+                        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f0802a0" android:background="@drawable/APKTOOL_RENAMED_0x7f070081" android:paddingLeft="14.0dp" android:paddingTop="8.0dp" android:paddingRight="14.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="-- FPS" android:paddingVertical="8.0dp" />
+                        <FrameLayout android:id="@id/APKTOOL_RENAMED_0x7f080193" android:background="@drawable/APKTOOL_RENAMED_0x7f070083" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="2.0dp" android:layout_marginBottom="18.0dp">
+                            <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f0800cd" android:padding="1.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="4.0">
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f080088" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginRight="2.0dp" android:layout_weight="1.0" />
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f080075" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:layout_weight="1.0" />
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f08006c" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:layout_weight="1.0" />
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f080087" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="2.0dp" android:layout_weight="1.0" />
+                            </LinearLayout>
+                            <com.rairin.booster.AnimatedModeButton android:textColor="#ffffff" android:id="@id/APKTOOL_RENAMED_0x7f0800cc" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:text="TUNING MODE" />
+                        </FrameLayout>
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="4.0">
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f08006f" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                                <TextView android:textSize="9.0sp" android:textColor="#aaaaaa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Clean" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f08006e" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                                <TextView android:textSize="9.0sp" android:textColor="#aaaaaa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="RAM" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f080077" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                                <TextView android:textSize="9.0sp" android:textColor="#aaaaaa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="DND" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f08008a" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+                                <TextView android:textSize="9.0sp" android:textColor="#aaaaaa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Hz" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </ScrollView>
+                <ScrollView android:id="@id/APKTOOL_RENAMED_0x7f0801cf" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dp">
+                            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050329" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f10001c" />
+                            <TextView android:textSize="10.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f10001b" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f080091" android:background="@drawable/APKTOOL_RENAMED_0x7f070079" android:padding="12.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700d2" android:tint="@color/APKTOOL_RENAMED_0x7f050314" android:contentDescription="@string/APKTOOL_RENAMED_0x7f10012c" />
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050329" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/APKTOOL_RENAMED_0x7f10012c" android:layout_weight="1.0" />
+                            <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f05032b" android:id="@id/APKTOOL_RENAMED_0x7f0802c0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f100126" android:layout_marginEnd="8.0dp" />
+                            <ImageView android:id="@id/APKTOOL_RENAMED_0x7f080055" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700a2" android:tint="#aaaaaa" android:contentDescription="@string/APKTOOL_RENAMED_0x7f10012c" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f080129" android:background="@drawable/APKTOOL_RENAMED_0x7f070082" android:padding="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:weightSum="3.0" android:backgroundTint="#121212">
+                            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f080090" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginEnd="3.0dp" />
+                                <TextView android:textSize="8.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100129" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f080092" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginStart="3.0dp" android:layout_marginEnd="3.0dp" />
+                                <TextView android:textSize="8.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/APKTOOL_RENAMED_0x7f10012b" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f08008f" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginStart="3.0dp" />
+                                <TextView android:textSize="8.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f050328" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100127" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f08009d" android:background="@drawable/APKTOOL_RENAMED_0x7f070079" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                            <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700be" android:tint="#8e8cff" />
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="Game Focus" android:layout_weight="1.0" />
+                            <com.rairin.booster.Toggle3DSwitch android:id="@id/APKTOOL_RENAMED_0x7f08025c" android:layout_width="68.0dp" android:layout_height="30.0dp" android:contentDescription="Game Focus switch" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f080099" android:background="@drawable/APKTOOL_RENAMED_0x7f070079" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                            <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700b2" android:tint="#34c759" />
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="Bypass Charging" android:layout_weight="1.0" />
+                            <com.rairin.booster.Toggle3DSwitch android:id="@id/APKTOOL_RENAMED_0x7f080257" android:layout_width="68.0dp" android:layout_height="30.0dp" android:contentDescription="Bypass Charging switch" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f08009a" android:background="@drawable/APKTOOL_RENAMED_0x7f070079" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                            <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700b9" android:tint="#ff9f0a" android:contentDescription="Color Boost" />
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="Color Boost" android:layout_weight="1.0" />
+                            <com.rairin.booster.Toggle3DSwitch android:id="@id/APKTOOL_RENAMED_0x7f08025a" android:layout_width="68.0dp" android:layout_height="30.0dp" android:contentDescription="Color Boost switch" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_RENAMED_0x7f0800c9" android:background="@drawable/APKTOOL_RENAMED_0x7f070082" android:padding="14.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:backgroundTint="#121212">
+                            <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f080228" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </ScrollView>
+                <ScrollView android:id="@id/APKTOOL_RENAMED_0x7f0801d1" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="15.0dp">
+                            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050329" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f100131" />
+                            <TextView android:textSize="10.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f100130" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f0800a0" android:background="@drawable/APKTOOL_RENAMED_0x7f070079" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                            <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700d3" android:tint="#7c5cff" android:contentDescription="@string/APKTOOL_RENAMED_0x7f10004c" />
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/APKTOOL_RENAMED_0x7f10004c" android:layout_weight="1.0" />
+                            <ImageView android:id="@id/APKTOOL_RENAMED_0x7f080085" android:background="@drawable/APKTOOL_RENAMED_0x7f07007b" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700c5" android:tint="#aaaaaa" android:contentDescription="@string/APKTOOL_RENAMED_0x7f10004c" android:layout_marginEnd="8.0dp" />
+                            <com.rairin.booster.Toggle3DSwitch android:id="@id/APKTOOL_RENAMED_0x7f08025e" android:layout_width="68.0dp" android:layout_height="30.0dp" android:contentDescription="@string/APKTOOL_RENAMED_0x7f10004c" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f080073" android:background="@drawable/APKTOOL_RENAMED_0x7f070079" android:padding="12.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                            <ImageView android:id="@id/APKTOOL_RENAMED_0x7f08013f" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700ba" android:tint="@color/APKTOOL_RENAMED_0x7f050312" android:contentDescription="@string/APKTOOL_RENAMED_0x7f100036" />
+                            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050329" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100036" android:layout_weight="1.0" />
+                            <ImageView android:id="@id/APKTOOL_RENAMED_0x7f080054" android:padding="8.0dp" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700a2" android:tint="#aaaaaa" android:contentDescription="@string/APKTOOL_RENAMED_0x7f100036" />
+                            <com.rairin.booster.Toggle3DSwitch android:id="@id/APKTOOL_RENAMED_0x7f08025b" android:layout_width="68.0dp" android:layout_height="30.0dp" android:contentDescription="@string/APKTOOL_RENAMED_0x7f100036" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_RENAMED_0x7f0800cb" android:background="@drawable/APKTOOL_RENAMED_0x7f070082" android:padding="14.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:backgroundTint="#121212">
+                            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f100030" />
+                            <FrameLayout android:background="@drawable/APKTOOL_RENAMED_0x7f07008c" android:layout_width="match_parent" android:layout_height="104.0dp" android:layout_marginTop="6.0dp">
+                                <com.rairin.booster.CrosshairView android:id="@id/APKTOOL_RENAMED_0x7f0800d7" android:layout_width="match_parent" android:layout_height="match_parent" />
+                            </FrameLayout>
+                            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100034" />
+                            <HorizontalScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                                <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f0801f5" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            </HorizontalScrollView>
+                            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100027" />
+                            <HorizontalScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                                <LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f0801f4" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            </HorizontalScrollView>
+                            <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100029" />
+                            <HorizontalScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f0801f2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            </HorizontalScrollView>
+                            <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f08022c" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+                            <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f080232" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+                            <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f080234" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+                            <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f080229" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+                            <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f080230" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+                            <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_RENAMED_0x7f050327" android:id="@id/APKTOOL_RENAMED_0x7f080072" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="Advanced" android:drawablePadding="6.0dp" android:drawableEnd="@drawable/APKTOOL_RENAMED_0x7f0700a2" />
+                            <LinearLayout android:orientation="vertical" android:id="@id/APKTOOL_RENAMED_0x7f0800ca" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f08022a" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+                                <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f080233" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+                                <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f08022d" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+                                <com.rairin.booster.RaiRinSlider android:id="@id/APKTOOL_RENAMED_0x7f08022e" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                                <TextView android:textSize="11.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f05032a" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f10002f" android:layout_weight="1.0" />
+                                <com.rairin.booster.Toggle3DSwitch android:id="@id/APKTOOL_RENAMED_0x7f080259" android:layout_width="60.0dp" android:layout_height="28.0dp" android:contentDescription="@string/APKTOOL_RENAMED_0x7f10002f" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                                <TextView android:textSize="11.0sp" android:textColor="@color/APKTOOL_RENAMED_0x7f05032a" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/APKTOOL_RENAMED_0x7f100028" android:layout_weight="1.0" />
+                                <com.rairin.booster.Toggle3DSwitch android:id="@id/APKTOOL_RENAMED_0x7f080258" android:layout_width="60.0dp" android:layout_height="28.0dp" android:contentDescription="@string/APKTOOL_RENAMED_0x7f100028" />
+                            </LinearLayout>
+                            <com.rairin.booster.Toggle3DButton android:id="@id/APKTOOL_RENAMED_0x7f080074" android:layout_width="match_parent" android:layout_height="32.0dp" android:layout_marginTop="14.0dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </ScrollView>
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/APKTOOL_RENAMED_0x7f07013a" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_marginBottom="3.0dp" android:minHeight="54.0dp" android:paddingStart="12.0dp" android:paddingEnd="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/APKTOOL_RENAMED_0x7f080050" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="fitCenter" android:contentDescription="@null" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="8.0dp">
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="?APKTOOL_RENAMED_0x7f0303a2" android:ellipsize="end" android:id="@id/APKTOOL_RENAMED_0x7f080051" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="9.0sp" android:textColor="?APKTOOL_RENAMED_0x7f03039a" android:ellipsize="end" android:id="@id/APKTOOL_RENAMED_0x7f080052" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:maxLines="1" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="74.0dp" android:layout_height="wrap_content">
+        <com.rairin.booster.Toggle3DSwitch android:layout_gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f080256" android:layout_width="64.0dp" android:layout_height="28.0dp" />
+    </FrameLayout>
+    <FrameLayout android:layout_width="74.0dp" android:layout_height="wrap_content">
+        <com.rairin.booster.Toggle3DSwitch android:layout_gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f080254" android:layout_width="64.0dp" android:layout_height="28.0dp" />
+    </FrameLayout>
+    <FrameLayout android:layout_width="74.0dp" android:layout_height="wrap_content">
+        <com.rairin.booster.Toggle3DSwitch android:layout_gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f080255" android:layout_width="64.0dp" android:layout_height="28.0dp" />
+    </FrameLayout>
+</LinearLayout>

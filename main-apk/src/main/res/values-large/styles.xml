@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_RENAMED_0x7f110051" parent="@style/APKTOOL_RENAMED_0x7f11004f" />
+    <style name="APKTOOL_RENAMED_0x7f110058" parent="@style/APKTOOL_RENAMED_0x7f110056" />
+    <style name="APKTOOL_RENAMED_0x7f110069" parent="@style/APKTOOL_RENAMED_0x7f110067" />
+    <style name="APKTOOL_RENAMED_0x7f110073" parent="@style/APKTOOL_RENAMED_0x7f110071" />
+    <style name="APKTOOL_RENAMED_0x7f110232" parent="@style/APKTOOL_RENAMED_0x7f11005b">
+        <item name="APKTOOL_RENAMED_0x7f0304d4">@dimen/APKTOOL_RENAMED_0x7f06001c</item>
+        <item name="APKTOOL_RENAMED_0x7f0304d5">@dimen/APKTOOL_RENAMED_0x7f06001d</item>
+        <item name="APKTOOL_RENAMED_0x7f0304d6">@dimen/APKTOOL_RENAMED_0x7f06001e</item>
+        <item name="APKTOOL_RENAMED_0x7f0304d7">@dimen/APKTOOL_RENAMED_0x7f06001f</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110245" parent="@style/APKTOOL_RENAMED_0x7f11005f">
+        <item name="APKTOOL_RENAMED_0x7f0304d4">@dimen/APKTOOL_RENAMED_0x7f06001c</item>
+        <item name="APKTOOL_RENAMED_0x7f0304d5">@dimen/APKTOOL_RENAMED_0x7f06001d</item>
+        <item name="APKTOOL_RENAMED_0x7f0304d6">@dimen/APKTOOL_RENAMED_0x7f06001e</item>
+        <item name="APKTOOL_RENAMED_0x7f0304d7">@dimen/APKTOOL_RENAMED_0x7f06001f</item>
+    </style>
+</resources>

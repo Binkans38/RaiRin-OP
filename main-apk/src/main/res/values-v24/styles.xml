@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_RENAMED_0x7f11003a" parent="@android:style/TextAppearance.Material.Widget.Button.Borderless.Colored" />
+    <style name="APKTOOL_RENAMED_0x7f11003b" parent="@android:style/TextAppearance.Material.Widget.Button.Colored" />
+    <style name="APKTOOL_RENAMED_0x7f110059" parent="@style/APKTOOL_RENAMED_0x7f1100ad" />
+    <style name="APKTOOL_RENAMED_0x7f11005b" parent="@style/APKTOOL_RENAMED_0x7f1100ae" />
+    <style name="APKTOOL_RENAMED_0x7f11005d" parent="@style/APKTOOL_RENAMED_0x7f1100af" />
+    <style name="APKTOOL_RENAMED_0x7f11005f" parent="@style/APKTOOL_RENAMED_0x7f1100b0" />
+    <style name="APKTOOL_RENAMED_0x7f11008d" parent="@style/APKTOOL_RENAMED_0x7f11008e">
+        <item name="android:colorBackground">@color/APKTOOL_RENAMED_0x7f050030</item>
+        <item name="android:buttonBarButtonStyle">?APKTOOL_RENAMED_0x7f030085</item>
+        <item name="android:timePickerDialogTheme">@style/APKTOOL_RENAMED_0x7f1102d3</item>
+        <item name="android:datePickerDialogTheme">@style/APKTOOL_RENAMED_0x7f1102d3</item>
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_RENAMED_0x7f110439</item>
+        <item name="APKTOOL_RENAMED_0x7f030004">@style/APKTOOL_RENAMED_0x7f1102d0</item>
+        <item name="APKTOOL_RENAMED_0x7f030005">@dimen/APKTOOL_RENAMED_0x7f0602e9</item>
+        <item name="APKTOOL_RENAMED_0x7f030007">@style/APKTOOL_RENAMED_0x7f1103e6</item>
+        <item name="APKTOOL_RENAMED_0x7f03000b">@style/APKTOOL_RENAMED_0x7f1102c7</item>
+        <item name="APKTOOL_RENAMED_0x7f03001e">@style/APKTOOL_RENAMED_0x7f1103e7</item>
+        <item name="APKTOOL_RENAMED_0x7f030022">@style/APKTOOL_RENAMED_0x7f11043b</item>
+        <item name="APKTOOL_RENAMED_0x7f03002b">@style/APKTOOL_RENAMED_0x7f1102d4</item>
+        <item name="APKTOOL_RENAMED_0x7f030035">@style/APKTOOL_RENAMED_0x7f1103ea</item>
+        <item name="APKTOOL_RENAMED_0x7f030072">@style/APKTOOL_RENAMED_0x7f1103fc</item>
+        <item name="APKTOOL_RENAMED_0x7f030075">@style/APKTOOL_RENAMED_0x7f1103f3</item>
+        <item name="APKTOOL_RENAMED_0x7f030076">@style/APKTOOL_RENAMED_0x7f1102cf</item>
+        <item name="APKTOOL_RENAMED_0x7f030085">@style/APKTOOL_RENAMED_0x7f1103fc</item>
+        <item name="APKTOOL_RENAMED_0x7f0300ac">@style/APKTOOL_RENAMED_0x7f110410</item>
+        <item name="APKTOOL_RENAMED_0x7f0300ed">?APKTOOL_RENAMED_0x7f030115</item>
+        <item name="APKTOOL_RENAMED_0x7f0300f4">@color/APKTOOL_RENAMED_0x7f050031</item>
+        <item name="APKTOOL_RENAMED_0x7f03010d">@color/APKTOOL_RENAMED_0x7f050037</item>
+        <item name="APKTOOL_RENAMED_0x7f03010f">@color/APKTOOL_RENAMED_0x7f050038</item>
+        <item name="APKTOOL_RENAMED_0x7f0301dc">@style/APKTOOL_RENAMED_0x7f110415</item>
+        <item name="APKTOOL_RENAMED_0x7f0302b6">@style/APKTOOL_RENAMED_0x7f11043a</item>
+        <item name="APKTOOL_RENAMED_0x7f0302c8">@style/APKTOOL_RENAMED_0x7f1102d8</item>
+        <item name="APKTOOL_RENAMED_0x7f0302d1">@style/APKTOOL_RENAMED_0x7f1102e0</item>
+        <item name="APKTOOL_RENAMED_0x7f0302db">@style/APKTOOL_RENAMED_0x7f110419</item>
+        <item name="APKTOOL_RENAMED_0x7f0302dc">@style/APKTOOL_RENAMED_0x7f1102df</item>
+        <item name="APKTOOL_RENAMED_0x7f0302f1">@style/APKTOOL_RENAMED_0x7f1102e6</item>
+        <item name="APKTOOL_RENAMED_0x7f030340">@style/APKTOOL_RENAMED_0x7f110437</item>
+        <item name="APKTOOL_RENAMED_0x7f03036e">@style/APKTOOL_RENAMED_0x7f110438</item>
+        <item name="APKTOOL_RENAMED_0x7f03037e">@style/APKTOOL_RENAMED_0x7f110411</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d7">@style/APKTOOL_RENAMED_0x7f110401</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d8">@style/APKTOOL_RENAMED_0x7f11043f</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d9">@style/APKTOOL_RENAMED_0x7f110441</item>
+        <item name="APKTOOL_RENAMED_0x7f03040d">@style/APKTOOL_RENAMED_0x7f110412</item>
+        <item name="APKTOOL_RENAMED_0x7f030428">@style/APKTOOL_RENAMED_0x7f110442</item>
+        <item name="APKTOOL_RENAMED_0x7f030447">?APKTOOL_RENAMED_0x7f030451</item>
+        <item name="APKTOOL_RENAMED_0x7f030450">?APKTOOL_RENAMED_0x7f030451</item>
+        <item name="APKTOOL_RENAMED_0x7f03045f">@style/APKTOOL_RENAMED_0x7f11044a</item>
+        <item name="APKTOOL_RENAMED_0x7f030460">@style/APKTOOL_RENAMED_0x7f11044c</item>
+        <item name="APKTOOL_RENAMED_0x7f030461">@style/APKTOOL_RENAMED_0x7f110449</item>
+        <item name="APKTOOL_RENAMED_0x7f030463">@style/APKTOOL_RENAMED_0x7f11044e</item>
+        <item name="APKTOOL_RENAMED_0x7f030464">@style/APKTOOL_RENAMED_0x7f110450</item>
+        <item name="APKTOOL_RENAMED_0x7f030465">@style/APKTOOL_RENAMED_0x7f11044d</item>
+        <item name="APKTOOL_RENAMED_0x7f030466">@style/APKTOOL_RENAMED_0x7f110449</item>
+        <item name="APKTOOL_RENAMED_0x7f03049c">@style/APKTOOL_RENAMED_0x7f11045c</item>
+        <item name="APKTOOL_RENAMED_0x7f0304c3">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f11008f" parent="@style/APKTOOL_RENAMED_0x7f110090">
+        <item name="android:colorBackground">@color/APKTOOL_RENAMED_0x7f050030</item>
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_RENAMED_0x7f110439</item>
+        <item name="APKTOOL_RENAMED_0x7f030004">@style/APKTOOL_RENAMED_0x7f1102d0</item>
+        <item name="APKTOOL_RENAMED_0x7f030005">@dimen/APKTOOL_RENAMED_0x7f0602e9</item>
+        <item name="APKTOOL_RENAMED_0x7f030007">@style/APKTOOL_RENAMED_0x7f1103e6</item>
+        <item name="APKTOOL_RENAMED_0x7f03000b">@style/APKTOOL_RENAMED_0x7f1102c7</item>
+        <item name="APKTOOL_RENAMED_0x7f03001e">@style/APKTOOL_RENAMED_0x7f1103e7</item>
+        <item name="APKTOOL_RENAMED_0x7f030022">@style/APKTOOL_RENAMED_0x7f11043b</item>
+        <item name="APKTOOL_RENAMED_0x7f03002b">@style/APKTOOL_RENAMED_0x7f1102d4</item>
+        <item name="APKTOOL_RENAMED_0x7f030035">@style/APKTOOL_RENAMED_0x7f1103ea</item>
+        <item name="APKTOOL_RENAMED_0x7f030072">@style/APKTOOL_RENAMED_0x7f1103fc</item>
+        <item name="APKTOOL_RENAMED_0x7f030075">@style/APKTOOL_RENAMED_0x7f1103f3</item>
+        <item name="APKTOOL_RENAMED_0x7f030085">@style/APKTOOL_RENAMED_0x7f1103fe</item>
+        <item name="APKTOOL_RENAMED_0x7f0300ac">@style/APKTOOL_RENAMED_0x7f110410</item>
+        <item name="APKTOOL_RENAMED_0x7f0300ed">?APKTOOL_RENAMED_0x7f030115</item>
+        <item name="APKTOOL_RENAMED_0x7f0300f4">@color/APKTOOL_RENAMED_0x7f050031</item>
+        <item name="APKTOOL_RENAMED_0x7f03010d">@color/APKTOOL_RENAMED_0x7f050037</item>
+        <item name="APKTOOL_RENAMED_0x7f03010f">@color/APKTOOL_RENAMED_0x7f050038</item>
+        <item name="APKTOOL_RENAMED_0x7f030115">@color/APKTOOL_RENAMED_0x7f05003a</item>
+        <item name="APKTOOL_RENAMED_0x7f0301dc">@style/APKTOOL_RENAMED_0x7f110415</item>
+        <item name="APKTOOL_RENAMED_0x7f0302b6">@style/APKTOOL_RENAMED_0x7f11043a</item>
+        <item name="APKTOOL_RENAMED_0x7f0302c8">@style/APKTOOL_RENAMED_0x7f1102d8</item>
+        <item name="APKTOOL_RENAMED_0x7f030340">@style/APKTOOL_RENAMED_0x7f110437</item>
+        <item name="APKTOOL_RENAMED_0x7f03036e">@style/APKTOOL_RENAMED_0x7f110438</item>
+        <item name="APKTOOL_RENAMED_0x7f03037e">@style/APKTOOL_RENAMED_0x7f110411</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d7">@style/APKTOOL_RENAMED_0x7f110401</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d8">@style/APKTOOL_RENAMED_0x7f11043f</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d9">@style/APKTOOL_RENAMED_0x7f110441</item>
+        <item name="APKTOOL_RENAMED_0x7f03040d">@style/APKTOOL_RENAMED_0x7f110412</item>
+        <item name="APKTOOL_RENAMED_0x7f030428">@style/APKTOOL_RENAMED_0x7f110442</item>
+        <item name="APKTOOL_RENAMED_0x7f030447">?APKTOOL_RENAMED_0x7f030451</item>
+        <item name="APKTOOL_RENAMED_0x7f030450">?APKTOOL_RENAMED_0x7f030451</item>
+        <item name="APKTOOL_RENAMED_0x7f03045f">@style/APKTOOL_RENAMED_0x7f11044a</item>
+        <item name="APKTOOL_RENAMED_0x7f030460">@style/APKTOOL_RENAMED_0x7f11044c</item>
+        <item name="APKTOOL_RENAMED_0x7f030461">@style/APKTOOL_RENAMED_0x7f110449</item>
+        <item name="APKTOOL_RENAMED_0x7f030463">@style/APKTOOL_RENAMED_0x7f11044e</item>
+        <item name="APKTOOL_RENAMED_0x7f030464">@style/APKTOOL_RENAMED_0x7f110450</item>
+        <item name="APKTOOL_RENAMED_0x7f030465">@style/APKTOOL_RENAMED_0x7f11044d</item>
+        <item name="APKTOOL_RENAMED_0x7f030466">@style/APKTOOL_RENAMED_0x7f110449</item>
+        <item name="APKTOOL_RENAMED_0x7f03049c">@style/APKTOOL_RENAMED_0x7f11045c</item>
+        <item name="APKTOOL_RENAMED_0x7f0304c3">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110091" parent="@style/APKTOOL_RENAMED_0x7f110092">
+        <item name="android:colorBackground">@color/APKTOOL_RENAMED_0x7f05003d</item>
+        <item name="android:buttonBarButtonStyle">?APKTOOL_RENAMED_0x7f030085</item>
+        <item name="android:timePickerDialogTheme">@style/APKTOOL_RENAMED_0x7f1102d3</item>
+        <item name="android:datePickerDialogTheme">@style/APKTOOL_RENAMED_0x7f1102d3</item>
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_RENAMED_0x7f110439</item>
+        <item name="APKTOOL_RENAMED_0x7f030004">@style/APKTOOL_RENAMED_0x7f1102d6</item>
+        <item name="APKTOOL_RENAMED_0x7f030005">@dimen/APKTOOL_RENAMED_0x7f0602e9</item>
+        <item name="APKTOOL_RENAMED_0x7f030007">@style/APKTOOL_RENAMED_0x7f110416</item>
+        <item name="APKTOOL_RENAMED_0x7f03001e">@style/APKTOOL_RENAMED_0x7f1103e7</item>
+        <item name="APKTOOL_RENAMED_0x7f030022">@style/APKTOOL_RENAMED_0x7f11043b</item>
+        <item name="APKTOOL_RENAMED_0x7f03002b">@style/APKTOOL_RENAMED_0x7f1102d4</item>
+        <item name="APKTOOL_RENAMED_0x7f030035">@style/APKTOOL_RENAMED_0x7f1103e8</item>
+        <item name="APKTOOL_RENAMED_0x7f030072">@style/APKTOOL_RENAMED_0x7f1103fc</item>
+        <item name="APKTOOL_RENAMED_0x7f030075">@style/APKTOOL_RENAMED_0x7f1103f3</item>
+        <item name="APKTOOL_RENAMED_0x7f030076">@style/APKTOOL_RENAMED_0x7f1102cf</item>
+        <item name="APKTOOL_RENAMED_0x7f030085">@style/APKTOOL_RENAMED_0x7f1103fc</item>
+        <item name="APKTOOL_RENAMED_0x7f0300ac">@style/APKTOOL_RENAMED_0x7f110410</item>
+        <item name="APKTOOL_RENAMED_0x7f0300ed">?APKTOOL_RENAMED_0x7f030115</item>
+        <item name="APKTOOL_RENAMED_0x7f0300f4">@color/APKTOOL_RENAMED_0x7f05003e</item>
+        <item name="APKTOOL_RENAMED_0x7f03010d">@color/APKTOOL_RENAMED_0x7f050044</item>
+        <item name="APKTOOL_RENAMED_0x7f03010f">@color/APKTOOL_RENAMED_0x7f050045</item>
+        <item name="APKTOOL_RENAMED_0x7f0301dc">@style/APKTOOL_RENAMED_0x7f110415</item>
+        <item name="APKTOOL_RENAMED_0x7f0302b6">@style/APKTOOL_RENAMED_0x7f11043a</item>
+        <item name="APKTOOL_RENAMED_0x7f0302c8">@style/APKTOOL_RENAMED_0x7f1102d8</item>
+        <item name="APKTOOL_RENAMED_0x7f0302d1">@style/APKTOOL_RENAMED_0x7f1102e0</item>
+        <item name="APKTOOL_RENAMED_0x7f0302db">@style/APKTOOL_RENAMED_0x7f110419</item>
+        <item name="APKTOOL_RENAMED_0x7f0302dc">@style/APKTOOL_RENAMED_0x7f1102df</item>
+        <item name="APKTOOL_RENAMED_0x7f0302f1">@style/APKTOOL_RENAMED_0x7f1102e6</item>
+        <item name="APKTOOL_RENAMED_0x7f030340">@style/APKTOOL_RENAMED_0x7f110437</item>
+        <item name="APKTOOL_RENAMED_0x7f03036e">@style/APKTOOL_RENAMED_0x7f110438</item>
+        <item name="APKTOOL_RENAMED_0x7f03037e">@style/APKTOOL_RENAMED_0x7f110411</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d7">@style/APKTOOL_RENAMED_0x7f110401</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d8">@style/APKTOOL_RENAMED_0x7f11043f</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d9">@style/APKTOOL_RENAMED_0x7f110441</item>
+        <item name="APKTOOL_RENAMED_0x7f03040d">@style/APKTOOL_RENAMED_0x7f110412</item>
+        <item name="APKTOOL_RENAMED_0x7f030428">@style/APKTOOL_RENAMED_0x7f110442</item>
+        <item name="APKTOOL_RENAMED_0x7f030447">?APKTOOL_RENAMED_0x7f030451</item>
+        <item name="APKTOOL_RENAMED_0x7f030450">?APKTOOL_RENAMED_0x7f030451</item>
+        <item name="APKTOOL_RENAMED_0x7f03045f">@style/APKTOOL_RENAMED_0x7f11044a</item>
+        <item name="APKTOOL_RENAMED_0x7f030460">@style/APKTOOL_RENAMED_0x7f11044c</item>
+        <item name="APKTOOL_RENAMED_0x7f030461">@style/APKTOOL_RENAMED_0x7f110449</item>
+        <item name="APKTOOL_RENAMED_0x7f030463">@style/APKTOOL_RENAMED_0x7f11044e</item>
+        <item name="APKTOOL_RENAMED_0x7f030464">@style/APKTOOL_RENAMED_0x7f110450</item>
+        <item name="APKTOOL_RENAMED_0x7f030465">@style/APKTOOL_RENAMED_0x7f11044d</item>
+        <item name="APKTOOL_RENAMED_0x7f030466">@style/APKTOOL_RENAMED_0x7f110449</item>
+        <item name="APKTOOL_RENAMED_0x7f03049c">@style/APKTOOL_RENAMED_0x7f11045c</item>
+        <item name="APKTOOL_RENAMED_0x7f0304c3">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110094" parent="@style/APKTOOL_RENAMED_0x7f110095">
+        <item name="android:colorBackground">@color/APKTOOL_RENAMED_0x7f05003d</item>
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_RENAMED_0x7f110439</item>
+        <item name="APKTOOL_RENAMED_0x7f030004">@style/APKTOOL_RENAMED_0x7f1102d6</item>
+        <item name="APKTOOL_RENAMED_0x7f030005">@dimen/APKTOOL_RENAMED_0x7f0602e9</item>
+        <item name="APKTOOL_RENAMED_0x7f030007">@style/APKTOOL_RENAMED_0x7f110416</item>
+        <item name="APKTOOL_RENAMED_0x7f03001e">@style/APKTOOL_RENAMED_0x7f1103e7</item>
+        <item name="APKTOOL_RENAMED_0x7f030022">@style/APKTOOL_RENAMED_0x7f11043b</item>
+        <item name="APKTOOL_RENAMED_0x7f03002b">@style/APKTOOL_RENAMED_0x7f1102d4</item>
+        <item name="APKTOOL_RENAMED_0x7f030035">@style/APKTOOL_RENAMED_0x7f1103e8</item>
+        <item name="APKTOOL_RENAMED_0x7f030072">@style/APKTOOL_RENAMED_0x7f1103fc</item>
+        <item name="APKTOOL_RENAMED_0x7f030075">@style/APKTOOL_RENAMED_0x7f1103f3</item>
+        <item name="APKTOOL_RENAMED_0x7f030085">@style/APKTOOL_RENAMED_0x7f1103fe</item>
+        <item name="APKTOOL_RENAMED_0x7f0300ac">@style/APKTOOL_RENAMED_0x7f110410</item>
+        <item name="APKTOOL_RENAMED_0x7f0300ed">?APKTOOL_RENAMED_0x7f030115</item>
+        <item name="APKTOOL_RENAMED_0x7f0300f4">@color/APKTOOL_RENAMED_0x7f05003e</item>
+        <item name="APKTOOL_RENAMED_0x7f03010d">@color/APKTOOL_RENAMED_0x7f050044</item>
+        <item name="APKTOOL_RENAMED_0x7f03010f">@color/APKTOOL_RENAMED_0x7f050045</item>
+        <item name="APKTOOL_RENAMED_0x7f030115">@color/APKTOOL_RENAMED_0x7f050047</item>
+        <item name="APKTOOL_RENAMED_0x7f0301dc">@style/APKTOOL_RENAMED_0x7f110415</item>
+        <item name="APKTOOL_RENAMED_0x7f0302b6">@style/APKTOOL_RENAMED_0x7f11043a</item>
+        <item name="APKTOOL_RENAMED_0x7f0302c8">@style/APKTOOL_RENAMED_0x7f1102d8</item>
+        <item name="APKTOOL_RENAMED_0x7f030340">@style/APKTOOL_RENAMED_0x7f110437</item>
+        <item name="APKTOOL_RENAMED_0x7f03036e">@style/APKTOOL_RENAMED_0x7f110438</item>
+        <item name="APKTOOL_RENAMED_0x7f03037e">@style/APKTOOL_RENAMED_0x7f110411</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d7">@style/APKTOOL_RENAMED_0x7f110401</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d8">@style/APKTOOL_RENAMED_0x7f11043f</item>
+        <item name="APKTOOL_RENAMED_0x7f0303d9">@style/APKTOOL_RENAMED_0x7f110441</item>
+        <item name="APKTOOL_RENAMED_0x7f03040d">@style/APKTOOL_RENAMED_0x7f110412</item>
+        <item name="APKTOOL_RENAMED_0x7f030428">@style/APKTOOL_RENAMED_0x7f110442</item>
+        <item name="APKTOOL_RENAMED_0x7f030447">?APKTOOL_RENAMED_0x7f030451</item>
+        <item name="APKTOOL_RENAMED_0x7f030450">?APKTOOL_RENAMED_0x7f030451</item>
+        <item name="APKTOOL_RENAMED_0x7f03045f">@style/APKTOOL_RENAMED_0x7f11044a</item>
+        <item name="APKTOOL_RENAMED_0x7f030460">@style/APKTOOL_RENAMED_0x7f11044c</item>
+        <item name="APKTOOL_RENAMED_0x7f030461">@style/APKTOOL_RENAMED_0x7f110449</item>
+        <item name="APKTOOL_RENAMED_0x7f030463">@style/APKTOOL_RENAMED_0x7f11044e</item>
+        <item name="APKTOOL_RENAMED_0x7f030464">@style/APKTOOL_RENAMED_0x7f110450</item>
+        <item name="APKTOOL_RENAMED_0x7f030465">@style/APKTOOL_RENAMED_0x7f11044d</item>
+        <item name="APKTOOL_RENAMED_0x7f030466">@style/APKTOOL_RENAMED_0x7f110449</item>
+        <item name="APKTOOL_RENAMED_0x7f03049c">@style/APKTOOL_RENAMED_0x7f11045c</item>
+        <item name="APKTOOL_RENAMED_0x7f0304c3">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100ad" parent="@style/APKTOOL_RENAMED_0x7f110085">
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_RENAMED_0x7f1103bd</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100ae" parent="@style/APKTOOL_RENAMED_0x7f110087">
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_RENAMED_0x7f1103bd</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100af" parent="@style/APKTOOL_RENAMED_0x7f110089">
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_RENAMED_0x7f1103bd</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100b0" parent="@style/APKTOOL_RENAMED_0x7f11008b">
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_RENAMED_0x7f1103bd</item>
+    </style>
+</resources>

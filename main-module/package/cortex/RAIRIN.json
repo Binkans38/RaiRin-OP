@@ -1,0 +1,391 @@
+{
+  "cpu_spoof": {
+    "blacklist": [],
+    "cpu_only_packages": []
+  },
+  "PACKAGES_ONEPLUS_15": {
+    "BRAND": "OnePlus",
+    "DEVICE": "OP611FL1",
+    "MANUFACTURER": "OnePlus",
+    "MODEL": "CPH2747",
+    "PRODUCT": "CPH2747",
+    "FINGERPRINT": "OnePlus\/CPH2747\/OP611FL1:15\/UP1A.231005.007\/V15.0.0.100(EX01):user\/release-keys",
+    "SOC_MODEL": "sm8850",
+    "HARDWARE": "oryon"
+  },
+  "PACKAGES_ONEPLUS_ACE_6": {
+    "BRAND": "OnePlus",
+    "DEVICE": "PLQ110",
+    "MANUFACTURER": "OnePlus",
+    "MODEL": "PLQ110",
+    "PRODUCT": "PLQ110",
+    "FINGERPRINT": "OnePlus\/PLQ110\/PLQ110:16\/UP1A.240101.001\/V16.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "Oryon-V2"
+  },
+  "PACKAGES_ONEPLUS_PAD_4": {
+    "BRAND": "OnePlus",
+    "DEVICE": "OPD2514",
+    "MANUFACTURER": "OnePlus",
+    "MODEL": "OPD2514",
+    "PRODUCT": "OPD2514",
+    "FINGERPRINT": "OnePlus\/OPD2514\/OPD2514:16\/UP1A.240101.001\/V16.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8850p",
+    "HARDWARE": "Oryon-V3"
+  },
+  "PACKAGES_IQOO_15_ULTRA": {
+    "BRAND": "vivo",
+    "DEVICE": "V2546A",
+    "MANUFACTURER": "vivo",
+    "MODEL": "V2546A",
+    "PRODUCT": "V2546A",
+    "FINGERPRINT": "vivo\/V2546A\/V2546A:15\/UP1A.231005.007\/compiler09121422:user\/release-keys"
+  },
+  "PACKAGES_ROG_PHONE_8_PRO": {
+    "BRAND": "asus",
+    "DEVICE": "AI2401",
+    "MANUFACTURER": "asus",
+    "MODEL": "ASUS_AI2401_A",
+    "PRODUCT": "WW_AI2401",
+    "FINGERPRINT": "asus\/WW_AI2401\/AI2401:14\/UKQ1.230924.001\/34.1420.1420.315:user\/release-keys"
+  },
+  "PACKAGES_SAMSUNG_S24_ULTRA": {
+    "BRAND": "samsung",
+    "DEVICE": "e3q",
+    "MANUFACTURER": "samsung",
+    "MODEL": "SM-S928B",
+    "PRODUCT": "e3qxxx",
+    "FINGERPRINT": "samsung\/e3qxxx\/e3q:14\/UP1A.231005.007\/S928BXXU1AXB5:user\/release-keys"
+  },
+  "PACKAGES_XIAOMI_14_ULTRA": {
+    "BRAND": "Xiaomi",
+    "DEVICE": "aurora",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "24030PN60G",
+    "PRODUCT": "aurora_global",
+    "FINGERPRINT": "Xiaomi\/aurora_global\/aurora:14\/UKQ1.230804.001\/V816.0.4.0.UNAMIXM:user\/release-keys"
+  },
+  "PACKAGES_POCO_F6_PRO": {
+    "BRAND": "POCO",
+    "DEVICE": "vermeer",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "23113RKC6G",
+    "PRODUCT": "vermeer_global",
+    "FINGERPRINT": "POCO\/vermeer_global\/vermeer:14\/UKQ1.230804.001\/V816.0.4.0.UNKMIXM:user\/release-keys"
+  },
+  "PACKAGES_POCO_F8_ULTRA": {
+    "BRAND": "POCO",
+    "DEVICE": "myron",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "25102PCBEG",
+    "PRODUCT": "myron_global",
+    "FINGERPRINT": "POCO\/myron_global\/myron:15\/UKQ1.240116.001\/V816.0.2.0.UNLMIXM:user\/release-keys"
+  },
+  "PACKAGES_XIAOMI_17T_PRO": {
+    "BRAND": "Xiaomi",
+    "DEVICE": "warhol",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "2602EPTC0G",
+    "PRODUCT": "warhol_global",
+    "FINGERPRINT": "Xiaomi\/warhol_global\/warhol:15\/UKQ1.240116.001\/V816.0.1.0.UNQMIXM:user\/release-keys"
+  },
+  "PACKAGES_XIAOMI_17_PRO": {
+    "BRAND": "Xiaomi",
+    "DEVICE": "pandora",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "25098PN5AC",
+    "PRODUCT": "pandora",
+    "FINGERPRINT": "Xiaomi\/pandora\/pandora:15\/UKQ1.240116.001\/V816.0.4.0.UNRMIXM:user\/release-keys"
+  },
+  "PACKAGES_MOTOROLA_SIGNATURE": {
+    "BRAND": "motorola",
+    "DEVICE": "vantage_g",
+    "MANUFACTURER": "motorola",
+    "MODEL": "motorola signature",
+    "PRODUCT": "vantage_g",
+    "FINGERPRINT": "motorola\/vantage_g\/vantage_g:16\/UP1A.240101.001\/V16.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8845",
+    "HARDWARE": "Oryon-V3"
+  },
+  "PACKAGES_NUBIA_REDMAGIC_11_PRO_PLUS": {
+    "BRAND": "REDMAGIC",
+    "DEVICE": "NX809J",
+    "MANUFACTURER": "nubia",
+    "MODEL": "NX809J",
+    "PRODUCT": "NX809J",
+    "FINGERPRINT": "REDMAGIC\/NX809J\/NX809J:16\/UP1A.240101.001\/V16.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8850",
+    "HARDWARE": "Oryon-V3"
+  },
+  "PACKAGES_OPPO_FIND_X9_ULTRA": {
+    "BRAND": "OPPO",
+    "DEVICE": "CPH2841",
+    "MANUFACTURER": "OPPO",
+    "MODEL": "CPH2841",
+    "PRODUCT": "CPH2841",
+    "FINGERPRINT": "OPPO\/CPH2841\/CPH2841:16\/UP1A.240101.001\/V16.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8850",
+    "HARDWARE": "Oryon-V3"
+  },
+  "PACKAGES_LENOVO_LEGION_Y700": {
+    "BRAND": "Lenovo",
+    "DEVICE": "TB-9707F",
+    "MANUFACTURER": "LENOVO",
+    "MODEL": "TB-9707F",
+    "PRODUCT": "TB-9707F",
+    "FINGERPRINT": "Lenovo\/TB-9707F\/TB-9707F:15\/UP1A.231005.007\/V15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8650",
+    "HARDWARE": "Cortex"
+  },
+  "PACKAGES_SAMSUNG_S25_ULTRA": {
+    "BRAND": "samsung",
+    "DEVICE": "e3s",
+    "MANUFACTURER": "samsung",
+    "MODEL": "SM-S938B",
+    "PRODUCT": "e3sxxx",
+    "FINGERPRINT": "samsung\/e3sxxx\/e3s:15\/AP3A.240905.015\/S938BXXU1AYB3:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_XIAOMI_15_ULTRA": {
+    "BRAND": "Xiaomi",
+    "DEVICE": "xuanyuan",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "25010PN30G",
+    "PRODUCT": "xuanyuan_global",
+    "FINGERPRINT": "Xiaomi\/xuanyuan_global\/xuanyuan:15\/AP3A.240905.015\/V816.0.5.0.VOAMIXM:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_ONEPLUS_13": {
+    "BRAND": "OnePlus",
+    "DEVICE": "PJZ110",
+    "MANUFACTURER": "OnePlus",
+    "MODEL": "PJZ110",
+    "PRODUCT": "PJZ110",
+    "FINGERPRINT": "OnePlus\/PJZ110\/PJZ110:15\/AP3A.240905.015\/P.15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_ROG_PHONE_9_PRO": {
+    "BRAND": "asus",
+    "DEVICE": "AI2501",
+    "MANUFACTURER": "asus",
+    "MODEL": "ASUS_AI2501_A",
+    "PRODUCT": "WW_AI2501",
+    "FINGERPRINT": "asus\/WW_AI2501\/AI2501:15\/AP3A.240905.015\/35.1810.1810.100:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_REDMAGIC_10_PRO": {
+    "BRAND": "REDMAGIC",
+    "DEVICE": "NX789J",
+    "MANUFACTURER": "nubia",
+    "MODEL": "NX789J",
+    "PRODUCT": "NX789J",
+    "FINGERPRINT": "REDMAGIC\/NX789J\/NX789J:15\/AP3A.240905.015\/V10.0.0:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_IQOO_13": {
+    "BRAND": "vivo",
+    "DEVICE": "V2408A",
+    "MANUFACTURER": "vivo",
+    "MODEL": "V2408A",
+    "PRODUCT": "V2408A",
+    "FINGERPRINT": "vivo\/V2408A\/V2408A:15\/AP3A.240905.015\/PD2408_A_15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_XIAOMI_14T_PRO": {
+    "BRAND": "Xiaomi",
+    "DEVICE": "rothko",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "2407FPN8EG",
+    "PRODUCT": "rothko_global",
+    "FINGERPRINT": "Xiaomi\/rothko_global\/rothko:14\/UKQ1.231207.002\/V816.0.12.0.UNNMIXM:user\/release-keys",
+    "SOC_MODEL": "mt6989",
+    "HARDWARE": "mt6989"
+  },
+  "PACKAGES_REDMI_K80_ULTRA": {
+    "BRAND": "Redmi",
+    "DEVICE": "dali",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "25060RK16C",
+    "PRODUCT": "dali",
+    "FINGERPRINT": "Redmi\/dali\/dali:15\/AP3A.240905.015\/V816.0.3.0.VOJCNXM:user\/release-keys",
+    "SOC_MODEL": "mt6991",
+    "HARDWARE": "mt6991"
+  },
+  "PACKAGES_VIVO_X200_PRO": {
+    "BRAND": "vivo",
+    "DEVICE": "bluebird",
+    "MANUFACTURER": "vivo",
+    "MODEL": "V2419A",
+    "PRODUCT": "V2419A",
+    "FINGERPRINT": "vivo\/V2419A\/V2419A:15\/AP3A.240905.015\/PD2419_A_15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "mt6989",
+    "HARDWARE": "mt6989"
+  },
+  "PACKAGES_OPPO_FIND_X8_PRO": {
+    "BRAND": "OPPO",
+    "DEVICE": "dodge",
+    "MANUFACTURER": "OPPO",
+    "MODEL": "PKX110",
+    "PRODUCT": "PKX110",
+    "FINGERPRINT": "OPPO\/PKX110\/PKX110:15\/AP3A.240905.015\/P.15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "mt6989",
+    "HARDWARE": "mt6989"
+  },
+  "PACKAGES_IQOO_NEO10_PRO": {
+    "BRAND": "iQOO",
+    "DEVICE": "sulu",
+    "MANUFACTURER": "vivo",
+    "MODEL": "V2407A",
+    "PRODUCT": "V2407A",
+    "FINGERPRINT": "vivo\/V2407A\/V2407A:15\/AP3A.240905.015\/PD2407_A_15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "mt6989",
+    "HARDWARE": "mt6989"
+  },
+  "PACKAGES_SAMSUNG_S25": {
+    "BRAND": "samsung",
+    "DEVICE": "SM-S931B",
+    "MANUFACTURER": "samsung",
+    "MODEL": "SM-S931B",
+    "PRODUCT": "SM-S931B",
+    "FINGERPRINT": "samsung\/SM-S931B\/SM-S931B:15\/AP3A.240905.015\/S931BXXU1AYA9:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_SAMSUNG_Z_FOLD_7": {
+    "BRAND": "samsung",
+    "DEVICE": "SM-F966B",
+    "MANUFACTURER": "samsung",
+    "MODEL": "SM-F966B",
+    "PRODUCT": "SM-F966B",
+    "FINGERPRINT": "samsung\/SM-F966B\/SM-F966B:15\/AP3A.240905.015\/F966BXXU1AYB2:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_ONEPLUS_13R": {
+    "BRAND": "OnePlus",
+    "DEVICE": "CPH2691",
+    "MANUFACTURER": "OnePlus",
+    "MODEL": "CPH2691",
+    "PRODUCT": "CPH2691",
+    "FINGERPRINT": "OnePlus\/CPH2691\/CPH2691:15\/UKQ1.230924.001\/P.14.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8650",
+    "HARDWARE": "Pineapple"
+  },
+  "PACKAGES_XIAOMI_15": {
+    "BRAND": "Xiaomi",
+    "DEVICE": "dada",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "24129PN74G",
+    "PRODUCT": "dada_global",
+    "FINGERPRINT": "Xiaomi\/dada_global\/dada:15\/AP3A.240905.015\/V816.0.4.0.VOCMIXM:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_POCO_F7_ULTRA": {
+    "BRAND": "POCO",
+    "DEVICE": "kawa",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "25018PCBCG",
+    "PRODUCT": "kawa_global",
+    "FINGERPRINT": "POCO\/kawa_global\/kawa:15\/AP3A.240905.015\/V816.0.2.0.VOEMIXM:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_VIVO_X200": {
+    "BRAND": "vivo",
+    "DEVICE": "V2413A",
+    "MANUFACTURER": "vivo",
+    "MODEL": "V2413A",
+    "PRODUCT": "V2413A",
+    "FINGERPRINT": "vivo\/V2413A\/V2413A:15\/AP3A.240905.015\/PD2413_A_15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_REALME_GT7_PRO": {
+    "BRAND": "realme",
+    "DEVICE": "RMX5091",
+    "MANUFACTURER": "realme",
+    "MODEL": "RMX5091",
+    "PRODUCT": "RMX5091",
+    "FINGERPRINT": "realme\/RMX5091\/RMX5091:15\/AP3A.240905.015\/RMX5091_15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_NUBIA_Z70_ULTRA": {
+    "BRAND": "nubia",
+    "DEVICE": "NX721J",
+    "MANUFACTURER": "nubia",
+    "MODEL": "NX721J",
+    "PRODUCT": "NX721J",
+    "FINGERPRINT": "nubia\/NX721J\/NX721J:15\/AP3A.240905.015\/V15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_HONOR_MAGIC7_PRO": {
+    "BRAND": "HONOR",
+    "DEVICE": "PTP-AN10",
+    "MANUFACTURER": "HONOR",
+    "MODEL": "PTP-AN10",
+    "PRODUCT": "PTP-AN10",
+    "FINGERPRINT": "HONOR\/PTP-AN10\/PTP-AN10:15\/HONORPTP-AN10\/6.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8750",
+    "HARDWARE": "qcom"
+  },
+  "PACKAGES_IQOO_12": {
+    "BRAND": "vivo",
+    "DEVICE": "V2309A",
+    "MANUFACTURER": "vivo",
+    "MODEL": "V2309A",
+    "PRODUCT": "V2309A",
+    "FINGERPRINT": "vivo\/V2309A\/V2309A:14\/UP1A.231005.007\/PD2309_A_14.0.0.100:user\/release-keys",
+    "SOC_MODEL": "sm8650",
+    "HARDWARE": "Pineapple"
+  },
+  "PACKAGES_OPPO_FIND_X8": {
+    "BRAND": "OPPO",
+    "DEVICE": "CPH2653",
+    "MANUFACTURER": "OPPO",
+    "MODEL": "CPH2653",
+    "PRODUCT": "CPH2653",
+    "FINGERPRINT": "OPPO\/CPH2653\/CPH2653:15\/AP3A.240905.015\/P.15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "mt6989",
+    "HARDWARE": "mt6989"
+  },
+  "PACKAGES_VIVO_X200_PRO_MINI": {
+    "BRAND": "vivo",
+    "DEVICE": "V2418A",
+    "MANUFACTURER": "vivo",
+    "MODEL": "V2418A",
+    "PRODUCT": "V2418A",
+    "FINGERPRINT": "vivo\/V2418A\/V2418A:15\/AP3A.240905.015\/PD2418_A_15.0.0.100:user\/release-keys",
+    "SOC_MODEL": "mt6989",
+    "HARDWARE": "mt6989"
+  },
+  "PACKAGES_ONEPLUS_ACE_5_PRO": {
+    "BRAND": "OnePlus",
+    "DEVICE": "PLK110",
+    "MANUFACTURER": "OnePlus",
+    "MODEL": "PLK110",
+    "PRODUCT": "PLK110",
+    "FINGERPRINT": "OnePlus\/PLK110\/PLK110:15\/AP3A.240905.015\/P.15.0.0.200:user\/release-keys",
+    "SOC_MODEL": "mt6989",
+    "HARDWARE": "mt6989"
+  },
+  "PACKAGES_REDMI_K80": {
+    "BRAND": "Redmi",
+    "DEVICE": "osaka",
+    "MANUFACTURER": "Xiaomi",
+    "MODEL": "24122RKC7C",
+    "PRODUCT": "osaka",
+    "FINGERPRINT": "Redmi\/osaka\/osaka:14\/UKQ1.231207.002\/V816.0.5.0.VONCNXM:user\/release-keys",
+    "SOC_MODEL": "sm8650",
+    "HARDWARE": "Pineapple"
+  },
+  "active_injections": {}
+}

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:gravity="start|bottom" android:id="@id/APKTOOL_RENAMED_0x7f0801aa" android:paddingBottom="@dimen/APKTOOL_RENAMED_0x7f060274" android:layout_width="match_parent" android:layout_height="wrap_content" app:APKTOOL_RENAMED_0x7f030042="APKTOOL_RENAMED_0x7f0802c5" app:APKTOOL_RENAMED_0x7f0301cf="@dimen/APKTOOL_RENAMED_0x7f060278" app:APKTOOL_RENAMED_0x7f0302ac="@dimen/APKTOOL_RENAMED_0x7f060269" style="?APKTOOL_RENAMED_0x7f0302d6"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

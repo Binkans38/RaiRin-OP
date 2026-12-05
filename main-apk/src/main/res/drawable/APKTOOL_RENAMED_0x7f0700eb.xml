@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_checked="true" android:id="@id/APKTOOL_RENAMED_0x7f0800b0" android:drawable="@drawable/APKTOOL_RENAMED_0x7f0700fb" />
+    <item android:id="@id/APKTOOL_RENAMED_0x7f08015b" android:drawable="@drawable/APKTOOL_RENAMED_0x7f0700fb" app:APKTOOL_RENAMED_0x7f0303f3="true" />
+    <item android:state_checked="false" android:id="@id/APKTOOL_RENAMED_0x7f0802c4" android:drawable="@drawable/APKTOOL_RENAMED_0x7f0700fc" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f0700ec" android:toId="@id/APKTOOL_RENAMED_0x7f0802c4" android:fromId="@id/APKTOOL_RENAMED_0x7f0800b0" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f0700f4" android:toId="@id/APKTOOL_RENAMED_0x7f0800b0" android:fromId="@id/APKTOOL_RENAMED_0x7f0802c4" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f0700ec" android:toId="@id/APKTOOL_RENAMED_0x7f0802c4" android:fromId="@id/APKTOOL_RENAMED_0x7f08015b" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f0700f4" android:toId="@id/APKTOOL_RENAMED_0x7f08015b" android:fromId="@id/APKTOOL_RENAMED_0x7f0802c4" />
+</animated-selector>

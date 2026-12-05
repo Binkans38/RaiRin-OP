@@ -1,0 +1,12 @@
+persist.sys.freeform_hack_infinix=true
+persist.sys.freeform_windows=true
+persist.sys.multi_window_mode=true
+persist.sys.multi_window_enabled=true
+persist.sys.multi_window_freeform=true
+persist.sys.window_mode_supported=true
+persist.sys.support_freeform=true
+
+persist.sys.multi_window_enabled=true
+persist.sys.split_screen_mode=true
+persist.sys.allow_split_screen=true
+persist.sys.force_split_screen_for_all_apps=true

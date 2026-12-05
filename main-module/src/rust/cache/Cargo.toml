@@ -1,0 +1,13 @@
+[package]
+name = "cache"
+version = "8.7.0"
+edition = "2021"
+authors = ["kaminarich"]
+description = "RaiRin application cache manager"
+
+[[bin]]
+name = "cache"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

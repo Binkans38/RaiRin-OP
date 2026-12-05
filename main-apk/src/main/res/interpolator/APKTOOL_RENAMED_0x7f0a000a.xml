@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pathInterpolator android:controlX1="@dimen/APKTOOL_RENAMED_0x7f0601f0" android:controlY1="@dimen/APKTOOL_RENAMED_0x7f0601f2" android:controlX2="@dimen/APKTOOL_RENAMED_0x7f0601f1" android:controlY2="@dimen/APKTOOL_RENAMED_0x7f0601f3"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

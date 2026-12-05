@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="33" android:compileSdkVersionCodename="13" package="com.rairin.booster" platformBuildVersionCode="33" platformBuildVersionName="13">
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <permission android:name="com.rairin.booster.permission.OVERMEE_INTERNAL" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.rairin.booster.permission.OVERMEE_INTERNAL"/>
+    <permission android:name="com.rairin.booster.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.rairin.booster.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/APKTOOL_RENAMED_0x7f130001" android:fullBackupContent="@xml/APKTOOL_RENAMED_0x7f130000" android:icon="@mipmap/APKTOOL_RENAMED_0x7f0d0000" android:label="@string/APKTOOL_RENAMED_0x7f10001e" android:name="com.rairin.booster.RaiRinApplication" android:roundIcon="@mipmap/APKTOOL_RENAMED_0x7f0d0001" android:supportsRtl="true" android:theme="@style/APKTOOL_RENAMED_0x7f11027a" android:usesCleartextTraffic="true">
+        <activity android:exported="true" android:name="com.rairin.booster.SplashActivity" android:screenOrientation="sensorLandscape" android:theme="@style/APKTOOL_RENAMED_0x7f11027a">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.rairin.booster.PermissionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.rairin.booster.DashboardActivity" android:screenOrientation="sensorLandscape" android:theme="@style/APKTOOL_RENAMED_0x7f110278"/>
+        <activity android:exported="false" android:name="com.rairin.booster.RecordListActivity" android:screenOrientation="fullSensor" android:theme="@style/APKTOOL_RENAMED_0x7f11027a"/>
+        <activity android:exported="false" android:name="com.rairin.booster.RecordDetailActivity" android:screenOrientation="fullSensor" android:theme="@style/APKTOOL_RENAMED_0x7f11027a"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.rairin.booster.ScreenRecordPermissionActivity" android:noHistory="true" android:theme="@style/APKTOOL_RENAMED_0x7f11027c"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.rairin.booster.BypassLaunchActivity" android:noHistory="true" android:showOnLockScreen="true" android:theme="@style/APKTOOL_RENAMED_0x7f11027c"/>
+        <service android:exported="false" android:name="com.rairin.booster.GameBridgeService" android:stopWithTask="false"/>
+        <receiver android:exported="false" android:name="com.rairin.booster.GameBridgeReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service android:foregroundServiceType="mediaProjection|microphone" android:name="com.rairin.booster.BoosterService" android:stopWithTask="false"/>
+        <activity android:exported="false" android:name="com.rairin.booster.NetControlActivity" android:screenOrientation="sensorLandscape" android:theme="@style/APKTOOL_RENAMED_0x7f110278"/>
+        <service android:exported="false" android:name="com.rairin.booster.NetControlService" android:permission="android.permission.BIND_VPN_SERVICE" android:stopWithTask="false">
+            <intent-filter>
+                <action android:name="android.net.VpnService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.rairin.booster.AlertService"/>
+        <receiver android:exported="false" android:name="com.rairin.booster.ReviveReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:label="@string/APKTOOL_RENAMED_0x7f1000e1" android:launchMode="singleTop" android:name="com.rairin.booster.OverMeeActivity" android:theme="@style/APKTOOL_RENAMED_0x7f110277"/>
+        <service android:exported="false" android:name="com.rairin.booster.OverMeeService" android:stopWithTask="false"/>
+        <service android:exported="true" android:label="@string/APKTOOL_RENAMED_0x7f1000fd" android:name="com.rairin.booster.OverMeeAccessibilityService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/APKTOOL_RENAMED_0x7f130002"/>
+        </service>
+        <service android:exported="true" android:icon="@drawable/APKTOOL_RENAMED_0x7f0700d3" android:label="@string/APKTOOL_RENAMED_0x7f1000e1" android:name="com.rairin.booster.OverMeeTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:icon="@drawable/APKTOOL_RENAMED_0x7f0700a7" android:label="RaiRin Bypass" android:name="com.rairin.booster.BypassTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.rairin.booster.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+        </provider>
+    </application>
+</manifest>

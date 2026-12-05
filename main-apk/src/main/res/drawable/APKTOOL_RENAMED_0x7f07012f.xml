@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/APKTOOL_RENAMED_0x7f070130" />
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="1.0dp" android:color="?APKTOOL_RENAMED_0x7f030393" />
+        </shape>
+    </item>
+</layer-list>

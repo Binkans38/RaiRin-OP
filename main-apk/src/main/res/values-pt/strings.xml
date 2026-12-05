@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_RENAMED_0x7f100000">Navegar para a página inicial</string>
+    <string name="APKTOOL_RENAMED_0x7f100001">Navegar para cima</string>
+    <string name="APKTOOL_RENAMED_0x7f100002">Mais opções</string>
+    <string name="APKTOOL_RENAMED_0x7f100003">Concluído</string>
+    <string name="APKTOOL_RENAMED_0x7f100004">Ver tudo</string>
+    <string name="APKTOOL_RENAMED_0x7f100005">Selecionar um app</string>
+    <string name="APKTOOL_RENAMED_0x7f100006">DESATIVADO</string>
+    <string name="APKTOOL_RENAMED_0x7f100007">ATIVADO</string>
+    <string name="APKTOOL_RENAMED_0x7f100008">Alt+</string>
+    <string name="APKTOOL_RENAMED_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_RENAMED_0x7f10000a">delete</string>
+    <string name="APKTOOL_RENAMED_0x7f10000b">enter</string>
+    <string name="APKTOOL_RENAMED_0x7f10000c">Function+</string>
+    <string name="APKTOOL_RENAMED_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_RENAMED_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_RENAMED_0x7f10000f">espaço</string>
+    <string name="APKTOOL_RENAMED_0x7f100010">Sym+</string>
+    <string name="APKTOOL_RENAMED_0x7f100011">Menu+</string>
+    <string name="APKTOOL_RENAMED_0x7f100012">Pesquisar…</string>
+    <string name="APKTOOL_RENAMED_0x7f100013">Limpar consulta</string>
+    <string name="APKTOOL_RENAMED_0x7f100014">Consulta de pesquisa</string>
+    <string name="APKTOOL_RENAMED_0x7f100015">Pesquisar</string>
+    <string name="APKTOOL_RENAMED_0x7f100016">Enviar consulta</string>
+    <string name="APKTOOL_RENAMED_0x7f100017">Pesquisa por voz</string>
+    <string name="APKTOOL_RENAMED_0x7f100018">Compartilhar com</string>
+    <string name="APKTOOL_RENAMED_0x7f100019">Compartilhar com %s</string>
+    <string name="APKTOOL_RENAMED_0x7f10001a">Recolher</string>
+    <string name="APKTOOL_RENAMED_0x7f10011b">Pesquisar</string>
+    <string name="APKTOOL_RENAMED_0x7f100125">999+</string>
+</resources>

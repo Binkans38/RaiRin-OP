@@ -1,0 +1,9 @@
+RaiRin module and applications
+Original author: kaminarich
+Main application: com.rairin.booster
+Toast application: bellavita.toast
+
+Third-party components retain their original licenses. The Zygisk API license
+is provided in third-party/zygisk/LICENSE. Android framework, AndroidX, Kotlin
+and other bundled application components retain their upstream rights and
+notices distributed in application metadata.

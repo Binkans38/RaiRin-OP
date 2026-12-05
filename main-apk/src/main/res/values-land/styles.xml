@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_RENAMED_0x7f11033f" parent="@style/APKTOOL_RENAMED_0x7f1100f8">
+        <item name="APKTOOL_RENAMED_0x7f030411">APKTOOL_RENAMED_0x7f0800a7</item>
+        <item name="APKTOOL_RENAMED_0x7f03041e">APKTOOL_RENAMED_0x7f080119</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110426" parent="@style/APKTOOL_RENAMED_0x7f110331">
+        <item name="android:textAppearance">?APKTOOL_RENAMED_0x7f030440</item>
+        <item name="android:textColor">?APKTOOL_RENAMED_0x7f0300fb</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_gravity">start|top</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">@integer/APKTOOL_RENAMED_0x7f090030</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f110429" parent="@style/APKTOOL_RENAMED_0x7f110110">
+        <item name="android:layout_gravity">start|bottom</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector android:height="@dimen/APKTOOL_RENAMED_0x7f0602dd" android:width="@dimen/APKTOOL_RENAMED_0x7f0602dd"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_pressed="true" android:id="@id/APKTOOL_RENAMED_0x7f0801e0" android:drawable="@drawable/APKTOOL_RENAMED_0x7f070106" />
+    <item android:state_checked="true" android:id="@id/APKTOOL_RENAMED_0x7f0800b0" android:drawable="@drawable/APKTOOL_RENAMED_0x7f070103" />
+    <item android:id="@id/APKTOOL_RENAMED_0x7f0802eb" android:drawable="@drawable/APKTOOL_RENAMED_0x7f070103" app:APKTOOL_RENAMED_0x7f0303f6="true" />
+    <item android:id="@id/APKTOOL_RENAMED_0x7f0802c4" android:drawable="@drawable/APKTOOL_RENAMED_0x7f070109" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f070107" android:toId="@id/APKTOOL_RENAMED_0x7f0800b0" android:fromId="@id/APKTOOL_RENAMED_0x7f0801e0" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f070107" android:toId="@id/APKTOOL_RENAMED_0x7f0802eb" android:fromId="@id/APKTOOL_RENAMED_0x7f0801e0" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f070108" android:toId="@id/APKTOOL_RENAMED_0x7f0802c4" android:fromId="@id/APKTOOL_RENAMED_0x7f0801e0" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f070104" android:toId="@id/APKTOOL_RENAMED_0x7f0801e0" android:fromId="@id/APKTOOL_RENAMED_0x7f0800b0" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f070105" android:toId="@id/APKTOOL_RENAMED_0x7f0802c4" android:fromId="@id/APKTOOL_RENAMED_0x7f0800b0" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f070104" android:toId="@id/APKTOOL_RENAMED_0x7f0801e0" android:fromId="@id/APKTOOL_RENAMED_0x7f0802eb" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f07010b" android:toId="@id/APKTOOL_RENAMED_0x7f0801e0" android:fromId="@id/APKTOOL_RENAMED_0x7f0802c4" />
+    <transition android:drawable="@drawable/APKTOOL_RENAMED_0x7f07010a" android:toId="@id/APKTOOL_RENAMED_0x7f0800b0" android:fromId="@id/APKTOOL_RENAMED_0x7f0802c4" />
+</animated-selector>

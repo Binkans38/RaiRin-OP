@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_RENAMED_0x7f11004b" parent="@style/APKTOOL_RENAMED_0x7f1100b1" />
+    <style name="APKTOOL_RENAMED_0x7f110052" parent="@style/APKTOOL_RENAMED_0x7f1100b2" />
+    <style name="APKTOOL_RENAMED_0x7f1100b1" parent="@style/APKTOOL_RENAMED_0x7f1100ab">
+        <item name="APKTOOL_RENAMED_0x7f0300f4">?android:colorError</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100b2" parent="@style/APKTOOL_RENAMED_0x7f1100ac">
+        <item name="APKTOOL_RENAMED_0x7f0300f4">?android:colorError</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100b3" parent="@style/APKTOOL_RENAMED_0x7f1100bd">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+    <style name="APKTOOL_RENAMED_0x7f1100f6" parent="@style/APKTOOL_RENAMED_0x7f1100b3" />
+    <style name="APKTOOL_RENAMED_0x7f110337" parent="@android:style/Widget">
+        <item name="android:background">?APKTOOL_RENAMED_0x7f03010d</item>
+        <item name="android:stateListAnimator">@animator/APKTOOL_RENAMED_0x7f020000</item>
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+</resources>

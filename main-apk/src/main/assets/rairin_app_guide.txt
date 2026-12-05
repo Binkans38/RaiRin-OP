@@ -1,0 +1,585 @@
+RAIRIN BOOSTER (R-BOOST / R-BOOST AI) - COMPLETE IN-APP GUIDE
+
+This guide is the authoritative description of the R-Boost app for RaiRin. It covers the main dashboard, every menu and option, the in-game overlay, the separate screens, how the features work, recommended settings, and warnings. If a menu label in the app differs from this guide, the app build is newer than the guide; say so instead of inventing behavior.
+
+FEATURE NAME LOOKUP (IMPORTANT)
+
+Some feature names are also generic Android terms. When the user asks about one of these, answer about the R-Boost feature first, not the generic concept, unless the user explicitly asks about Android itself:
+- "Idle RAM" = the RAM popup's "Idle RAM Maintenance" daemon. It is off by default, minimum free RAM defaults to 1024 MB, check interval defaults to 15 minutes, and it compacts memory and drops clean caches only while no game is active. It is not a question about Android free RAM.
+- "RAM" on the dashboard = the live memory meter. The in-game "Clean RAM" quick tool is a one-shot clean and is separate from Idle RAM Maintenance.
+- "PACING" = the frame-pacing toggle in the in-game overlay.
+- "Bypass" = the dashboard Bypass Charging switch or the Quick Settings Bypass panel. "Auto Bypass" starts bypass above a battery threshold (default 80%); "Auto Cut" stops charging at a threshold (default 90%).
+- "Downscale" = per-game render resolution scaling in GAME SETTINGS.
+- "Spoof" = per-game device-profile spoofing in GAME SETTINGS.
+- "Color Boost" = saturation control in TWEAK and the in-game overlay.
+- "Game Focus" = the in-game thermal/performance focus toggle.
+- "OverMee" = pixel-mask privacy/burn-in feature, not a performance mode.
+- "Engine V1/V2" = the module tuning variant, not the app version.
+- "DND" = the Do Not Disturb quick toggle in the in-game overlay.
+
+WHAT R-BOOST IS
+
+R-Boost is the Android dashboard/overlay for the RaiRin-AI Magisk module. The app is the control surface; most real work is done by root shell commands and module scripts/daemons under /data/adb/modules/RaiRin-AI and /data/local/tmp/RaiRin-AI.
+
+Requirements:
+- A rooted Android device for most tuning features. Without root, many controls appear to work but do nothing.
+- The RaiRin-AI module installed. The app is built to work with that module.
+- Overlay permission ("Display over other apps").
+- Battery optimization exemption is strongly recommended.
+- Notification permission on Android 13+.
+- The app is arm64-v8a.
+
+"R-Boost online" or "Online" means the RaiRin game daemon process is running. "Offline" means the daemon is not running, so the in-game overlay and several engine features cannot work; OverMee is independent and can still be used offline. The "Engine Active" text in the in-game overlay header is a static label, not a live health indicator.
+
+Many module actions are "fire and forget": the app sends a root command and the UI may glow or change before the script reports success. A glow does not always prove the module command succeeded.
+
+FIRST LAUNCH AND PERMISSIONS
+
+Splash screen:
+- Shows the RaiRin logo and the steps "Checking Root...", "Injecting Core...", "Starting Engine...".
+- Then opens the permission screen or the dashboard.
+
+Permission screen:
+- Title "SETUP RAIRIN AI", subtitle "Required Permissions".
+- "Display Over Other Apps" - required for the floating handle and in-game overlay.
+- "Ignore Battery Optimization" - recommended so the overlay and daemons are not killed.
+- On Android 13+, notifications are also requested when you tap ENTER DASHBOARD. If notifications are missing, the app asks you to allow them first.
+- Button "ENTER DASHBOARD". If overlay permission is missing, it refuses and tells you to allow overlay first. Battery optimization is recommended but not blocking.
+- If all permissions are already granted, the screen can be skipped automatically.
+- There is no permissions entry inside the dashboard. Use Android system settings if you need to change them later.
+
+MAIN DASHBOARD - TOP STATUS BAR
+
+- "R-BOOST AI" brand on the left.
+- "Online" or "Offline" daemon status with a status LED.
+- Clock in HH:mm format.
+- CPU and RAM mini meters. Green below 65%, amber 65-84%, red at 85% or above.
+- Battery temperature and battery fill; a charging bolt appears while charging. Battery warning color below 20%.
+- These update about every 2 seconds while the dashboard is visible.
+- The selected game's artwork is used as a dimmed background. The dashboard keeps the screen on while it is open.
+
+MAIN DASHBOARD - GAME RAIL AND HERO CARD
+
+Game rail:
+- Horizontal list of games. Tap an item to select it.
+- The selected item is full size; other items are slightly smaller and dimmed.
+- The "+" button (content description "Add game") opens the Add App / Game dialog.
+- Empty state: "No games yet" and "Add a game using the + button".
+
+Hero card:
+- Shows the selected game's name and artwork.
+- "Tap artwork to change background" - opens the image picker for a custom banner.
+- Two status pills: "No Spoof" or the active spoof profile, and "Default Res" or the current downscale. These pills are status only; tapping them does not open settings.
+- "FPS Monitor" - opens FPS Records for the selected game. If no game is selected it shows "Please select a game first".
+- "V1" / "V2" button - opens Select Engine Mode. V1 is stable; V2 is experimental and more aggressive. The choice is global and is stored in the module's v_mode file; an invalid value falls back to V1.
+- "Start Game" - starts the overlay service, shows "Optimizing & Launching...", then launches the selected game after about one second. If no game is selected, nothing happens. If the game cannot be launched: "Game not found!" or "Failed to launch game".
+- "More game options" (three-dot icon) - opens GAME SETTINGS.
+
+MAIN DASHBOARD - TOOLS BANK
+
+The expand/collapse arrow shows or hides the menu row:
+- "RAM" - opens the RAM popup.
+- "Tweak" - opens the TWEAK popup.
+- "Battery" - opens the BATTERY popup.
+- "Ask RaiRin" - opens the chat popup.
+- "OverMee" - opens the OverMee pixel-mask screen. It works even when R-Boost is offline.
+
+Theme:
+- The dashboard automatically follows the Android system light/dark theme.
+- There is no manual Auto/Light/Dark selector in this build, even though those strings exist in the resources.
+
+ADD APP / GAME
+
+Dialog title: "Add App / Game".
+- Two tabs: "Gamelist" and "Whitelist". The selected tab is latched.
+- Lists installed user apps with icons and names. Tapping a row toggles it.
+- Added rows show a green "[ADDED]" prefix in Gamelist mode, or "[WHITELIST]" in Whitelist mode.
+- Gamelist is the list of games that trigger the in-game overlay. Adding a game to Gamelist also adds it to the Whitelist.
+- Removing a game from Gamelist deliberately does NOT remove it from the Whitelist. Manage Whitelist entries separately.
+- Whitelist is a separate superset kept for the module. Whitelist-only entries remain even if the same package is later removed from Gamelist.
+- The selected game is kept across rotation, but a full app restart may fall back to the first game in the list.
+- There is no search box.
+- Toast examples: "Added to Gamelist", "Removed from Gamelist", "Added to Whitelist", "Removed from Whitelist".
+- If the package manager hides apps, the app falls back to "pm list packages -3" through root.
+
+GAME SETTINGS (More game options)
+
+Popup title: "GAME SETTINGS". It contains:
+1. "Test Overlay" switch - starts or stops the in-game overlay without needing a game. Toasts: "Test overlay ON", "Test overlay OFF", "Could not start the overlay service". Use this to test permissions and the overlay before launching a game.
+2. "Per Apps Internet Control" - always enabled; opens the global Net Control screen.
+3. "Spoof Device Profile" - per-game; disabled when no game is selected.
+4. "Downscale Resolution" - per-game; disabled when no game is selected.
+5. "Banner" - per-game; disabled when no game is selected.
+6. "Gemini API Keys" - opens the key setup dialog.
+7. "Screen Record Settings" - opens the video recording settings.
+8. "Logs" - opens the log viewer.
+
+SPOOF DEVICE PROFILE
+
+Dialog title: "Spoof Profile"; subtitle shows the app label and the number of profiles.
+- Filters: "CHIPSET" and "DEVICE CATEGORY"; both start with "All".
+- Rows show the profile name, chipset/SoC model, and category. The active profile has an "ACTIVE" badge.
+- Categories include Gaming, Gaming Tablet, Tablet, Performance, and Flagship.
+- Empty filter result: "No profile matches this filter".
+- Applying writes the chosen profile into RAIRIN.json under active_injections for that package, with mode "with_cpu", then verifies the read-back.
+- "RESET SPOOF" removes the active spoof for that game. It does not delete the profile definitions.
+- Applying spoof requires root and a writable module config. Failures include "cannot write module config (no root or read-only)" and "config saved but profile not present".
+- Restart the game after applying or resetting a spoof.
+- Use spoof only when a game misdetects the device or needs a specific profile. Otherwise keep "No Spoof"; spoofing can cause crashes, login issues, or detection problems.
+- Some games may treat spoofing as cheating or violate their terms. Explain the risk, do not encourage it.
+
+DOWNSCALE RESOLUTION
+
+Dialog title: "Select Downscale Resolution".
+Options: "100% (Default)", "90%", "80%", "75%", "70%", "60%", "50%", "40%", "30%".
+- 100% restores the game with Android's game overlay reset commands.
+- Other values use the Android game overlay/downscale commands, then always force-stop the target app.
+- Toasts: "Restored to 100%. App force-stopped." or "Scaled to N%. App force-stopped."
+- Lower resolution reduces GPU load and heat but makes the image softer. Start mild: 90% or 80%. Use 100% if text or UI looks bad.
+- The app is force-stopped, so unsaved game progress may be lost. Relaunch the game manually.
+- Support depends on the Android version and device; some games ignore it.
+
+BANNER
+
+Dialog title: "Game Banner".
+Hint: "Priority: custom image > RaiRin banner > stock. Choosing a source overrides the custom image. Online falls back to stock when the game is not in the repository."
+- "Restore Stock Banner" - uses the game's stock banner. Toast: "Stock Banner Restored".
+- "Fetch RaiRin Banner" - downloads the RaiRin online banner. Toast: "Fetching RaiRin Banner…". If the game is not in the repository, it falls back to stock.
+- Picking a custom image from the artwork tap clears the stock/online flags and uses the local image.
+- Online banners are cached; the cache is refreshed periodically and falls back to an older cached image or stock if the network fails.
+
+GEMINI API KEYS
+
+Dialog title: "Setup Gemini API Keys"; subtitle "Keys will auto-rotate. Put as many as you want up to 5."
+- Five fields "Key 1" to "Key 5". "Save Keys" stores them locally in the app preferences.
+- Empty fields are allowed. If no key is available, chat replies "⚠️ Please set Gemini API Keys in GAME SETTINGS → Gemini API Keys first!".
+- Keys are tried in order, and each key is tried against the model list before moving to the next key. This spreads rate limits.
+- Keys are stored on the device in plain app preferences. Do not share screenshots containing them. Use your own keys and revoke any key you believe is exposed.
+
+SCREEN RECORD SETTINGS
+
+Dialog title: "Screen Record"; subtitle "Press REC in the game overlay to start".
+- "RESOLUTION": "720p" or "1080p". Default 720p.
+- "BITRATE": "AUTO", "8 Mbps", "16 Mbps", "24 Mbps". Default AUTO. AUTO is roughly 0.1 x width x height x fps bits per second.
+- "FRAMERATE": "60 FPS", "90 FPS", "120 FPS". Default 60. Higher frame rates may be capped or unstable on some devices.
+- "AUDIO SOURCE": "Mic", "Internal", "Mic + Int", "Mute". Default Internal.
+- "SAVE SETTINGS" persists the choices and may request microphone and notification permissions. Toast: "Saved. Press REC in the game overlay to record."
+- Recording itself starts from the in-game overlay REC button. Every press asks for screen-capture consent again.
+- Output: MP4 (H.264 + AAC) in DCIM/RaiRin, named RaiRin_yyyyMMdd_HHmmss.mp4.
+- Internal audio requires Android 10+ and only captures apps that allow playback capture. If audio fails, recording continues video-only.
+- The recording captures the game plus the RaiRin overlay and crosshair. Hide the overlay/crosshair if you do not want them in the video.
+- Stop recording from the overlay REC button. A notification "RaiRin Recording Active" / "Screen recording in progress" appears while recording. Screen video recording can continue after the game exits until you stop it or the service ends.
+- The stop toast says "Screen Recording Saved to DCIM/RaiRin" even if the final write failed. Verify the file in DCIM/RaiRin before relying on it.
+- Recommended: 720p / AUTO / 60 FPS / Internal for stable recordings. Use 1080p / 60 / 16-24 Mbps for quality. Use 90/120 FPS only if the device and game can sustain it.
+
+LOGS
+
+Dialog title: "LOGS".
+- Shows crash logs and governor-guard logs. Body starts with "Reading…".
+- Empty state: "No logs recorded." and meta "files/crash.log • empty".
+- Actions: "CLEAR", "COPY", "SAVE".
+- SAVE writes rairin-log-yyyyMMdd-HHmmss.txt to Downloads on Android 10+.
+- Use logs when reporting a crash or a feature that silently fails. Logs may contain device and app details; review before sharing.
+
+RAM POPUP
+
+Title "RAM".
+- "Idle RAM Maintenance" switch; subtitle "Cleans only while no game is active". Off by default.
+- "MINIMUM FREE RAM": 128-8192 MB, step 128, default 1024 MB.
+- "CHECK INTERVAL": 1-120 minutes, default 15 minutes.
+- The sliders are disabled and dimmed when the switch is off.
+- Status shows "Checking daemon status..." then "Daemon: ..." or "Daemon stopped: ..." plus free MB.
+- How it works: the idle-RAM daemon watches free memory and, only while no game is active, compacts memory and drops clean caches. It is separate from the in-game RAM quick tool.
+- Recommended: leave it off unless idle memory pressure is a problem. If needed, use 1024 MB and 15 minutes. Avoid a very high minimum or a very short interval, which can cause repeated cleaning and battery drain.
+
+TWEAK POPUP
+
+Title "TWEAK". Rows:
+1. "Global Render"
+2. "Refresh Rate"
+3. "Chipset (SoC)"
+4. "Default Governor"
+5. "Color Boost"
+
+GLOBAL RENDER:
+- Dialog "Select Global Render": "Default", "Vulkan", "SkiaGL", "Hybrid".
+- This switches the Android renderer through module binaries. Applying a new renderer turns the screen off and on automatically, and the app warns first.
+- Missing binary: "Render binary not found: ...". Re-selecting the current mode: "Already on ...". Success: "Global Render set to ...".
+- Recommended: stay on "Default". Try Vulkan/SkiaGL/Hybrid only if you are troubleshooting rendering or performance, one at a time. If the screen stays black or apps misbehave, wait, reboot, and set Default again.
+- This is a global setting, not per-game.
+
+REFRESH RATE:
+- Runs the module's refresh-rate script immediately, waits briefly, then shows "Current: N Hz" and toast "Refresh rate applied".
+- There is no submenu. Use it if the refresh rate is stuck low or the game does not switch modes. If nothing changes, the device/kernel may not support the script.
+
+CHIPSET (SOC):
+- Dialog "Select Chipset (SoC)": "MediaTek", "Snapdragon", "Exynos", "UniSOC", "Tensor".
+- Writes the selected value to the module's SoC file and verifies it. It is used by module tuning.
+- Select the device's actual chipset. If you are unsure, check the device specs or a system-info app. A wrong chipset can make module scripts choose the wrong tuning.
+- Failure: "Write failed" / "Failed to write ...".
+
+DEFAULT GOVERNOR:
+- Dialog "Select Default Governor" lists the governors available on the device. The current one is marked "(current)".
+- Applying writes the governor to all CPU policies and verifies it. Success: "Default governor set to X"; failure: "Failed to set governor X".
+- The "performance" governor is locked. Selecting it shows "Use RaiRin Mode, No need manually set perfomance governor". Use the overlay R-BOOST mode instead.
+- Recommended: keep the stock governor (often schedutil) or choose a balanced governor. Avoid forcing performance all the time; it increases heat and battery drain.
+- Governor Guard remembers the saved governor and re-applies it if the system changes it.
+
+COLOR BOOST:
+- Dialog "Color Boost"; switch "Enable Color Boost"; slider "Saturation" from 0.1 to 2.0, step 0.1, default 0.8.
+- Uses a kernel KCAL node when available, otherwise SurfaceFlinger's saturation call. It is global and persists across games.
+- 1.0 is neutral. 0.8 (the default) is slightly muted. 1.1-1.3 gives a mild boost. Above 1.5 colors can clip or look unnatural.
+- Recommended: off for color-accurate work; 1.0 neutral; 1.1-1.2 for a subtle gaming boost. If colors look wrong, turn it off or set 1.0.
+- The dashboard and overlay share the same setting.
+
+BATTERY POPUP
+
+Title "BATTERY". Rows:
+1. "Passive Powersave" switch; subtitle "Reduce battery drain during idle".
+2. "Limit CPU"; subtitle "Limit Frequency to save battery/heat".
+3. "Standby CPU"; subtitle "Reduce lag on screen off-on".
+
+PASSIVE POWERSAVE:
+- Writes on/off to the module's battery mode file. After toggling, the app restores a valid Standby CPU value because the module scripts can blank it.
+- Recommended: on for idle battery saving; off if you want maximum responsiveness.
+
+LIMIT CPU:
+- Dialog "Select CPU Limit": "Off", "90%", "80%", "70%", "60%", "50%", "40%", "30%", "20%".
+- "Off" writes 100; other values write that percentage to the module's powersave file.
+- Recommended: Off normally. Use 80-90% for mild heat/battery control, 70% for hot devices, and avoid below 60% unless you accept stutter.
+- This is a cap, not a governor; it can make heavy games stutter.
+
+STANDBY CPU:
+- Dialog "Select Standby CPU": "Battery Friendly" (value 7), "Medium" (012), "Fast" (345), "Fastest" (01234567). Default Medium.
+- Controls which CPU cores stay available when the screen is off/on, reducing wake lag.
+- Recommended: Medium. Use Fast/Fastest if you notice delay after unlocking; use Battery Friendly if idle drain matters more.
+- The last choice is remembered and restored if the file is blank.
+
+ASK RAIRIN (CHAT)
+
+Popup: a chat transcript, a text field, a drop-down mode button, and a send button.
+- "/ask (Normal Chat)" - for questions, explanations, and recommendations. Hint: "Ask me anything...". The shell field is always empty; it does not execute anything.
+- "/command (Shell Gen)" - for creating an executable root shell script, not for asking questions. Hint: "Create shell command...". Describe the change you want; the reply is shown, then a confirmation dialog "Confirm Execution" displays the script with "CANCEL" and "APPLY". Review every line, then tap APPLY to run it through the native root shell or CANCEL to stop.
+- The mode drop-down is the small arrow at the left of the input field.
+- Welcome bubble: RaiRin invites any question and explains the two modes: /ask for questions and explanations, /command for generating an executable root shell script that must be reviewed and applied.
+- No conversation history: each message is sent alone. If a follow-up depends on context, repeat the important details in the new message.
+- Thinking state: "RaiRin is thinking...".
+- Failure: "Connection failed. All API Keys or Models are invalid/limited. Last attempt: ...".
+- The AI needs internet and at least one valid Gemini API key.
+- Security rules in both modes: it refuses requests to disable thermal protection, wipe /system or /data, modify partitions, or run destructive commands. It also refuses to touch /data/local/tmp and /data/adb/modules in generated shell scripts.
+- Never apply a /command script you do not understand. Review every line; the confirmation dialog is the safety gate.
+- Ask RaiRin knows this guide and can explain any R-Boost menu, option, recommended setting, or workflow. It cannot see live device values or change settings in /ask mode; it can only tell you where to look or what to tap.
+- Good questions: "Where is the thermal setting?", "What does PACING do?", "What settings do you recommend for a long gaming session?", "Why is my FPS recording empty?", "What is the difference between Engine V1 and V2?", "Explain the crosshair sliders."
+
+FPS MONITOR AND FPS RECORDS
+
+FPS Monitor button:
+- Opens FPS Records filtered to the selected game. It requires a selected game.
+- This is the only entry to FPS Records; it is not in GAME SETTINGS.
+
+FPS Records list:
+- Title "FPS Records"; subtitle "Tap to open • Long press to delete".
+- Summary: "SESSIONS", "PLAY TIME", "BEST AVG", "PEAK TEMP".
+- Sort chip cycles "Newest", "Best FPS", "Longest".
+- Filter chips: "All games" and the selected game.
+- Header: "N of M • swipe to delete".
+- Empty states: "No records yet" / "Start a recording from the in-game overlay to track performance."; filtered: "No records for this game" / "Record a session for this game, or show every record." with "Show all records".
+- Swipe a row to delete. Dialog "Record deleted" with the app name, "UNDO" and "Delete". UNDO restores the row; Delete removes it from disk; dismissing the dialog also deletes it.
+- Long press: "Delete record?" / "This removes the log permanently." / "Delete" / "Cancel".
+- Each row shows date, duration, performance mode, average FPS, 1% low, peak temperature, stability, and a sparkline.
+- Records are capped at 200; each log is capped at about 8 MB.
+- FPS recording stops automatically when the game exits or the sample limit is reached. The record stores the performance/thermal mode at save time, so changing modes mid-session can mislabel it.
+
+FPS Record detail:
+- Title "Record Detail"; subtitle "Performance • Thermals".
+- Stats: average, minimum, maximum, median, 1% low, 0.1% low, stability, target FPS.
+- Temperatures: average, minimum, maximum, and temperature rise.
+- Stability colors: 80%+ green, 60%+ amber, below 60% red.
+- Graph "FRAME RATE & TEMPERATURE"; drag to inspect a moment. Missing data: "Record samples are unavailable".
+- Thermal-throttle badge appears when FPS drops at least 12% between the first and last third of the session and temperature rises at least 3.0°C, with at least 30 samples. Otherwise it shows a stable badge.
+- Device card: model, chipset, Android version, kernel.
+- "Delete this record" opens "Delete log?" / "This action cannot be undone." / "Delete" / "Cancel".
+- How to read it: average FPS alone is not enough. 1% low and stability show stutter. A big temperature rise plus falling FPS usually means thermal throttling. Compare sessions with similar modes and durations.
+
+IN-GAME OVERLAY
+
+The overlay appears when a game from the Gamelist is active, or when Test Overlay is on.
+- Floating handle: drag it anywhere; tap it to open the dashboard. It snaps to the left/right edge and can hide partly off-screen. Its FPS label updates about once per second.
+- If the handle is lost off-screen, reopen the app or restart the overlay/booster service. The handle position is not remembered across sessions.
+- While the overlay dashboard is open it blocks game touches. Close it with the X or by tapping outside; Android Back does not close it.
+
+Overlay header:
+- "R-BOOST AI", battery icon, 24-hour clock, and the static "Engine Active" label.
+- "REC" - screen video recording toggle. It blinks while recording. Every start asks for MediaProjection consent.
+- "PACING" - frame-pacing toggle. It persists across sessions and restarts the boost daemon with pacing enabled/disabled. Use it only if you see uneven frame pacing or stutter. It has no success toast.
+
+Home page:
+- CPU gauge: real CPU utilization 0-100%, center shows the peak current CPU frequency in GHz.
+- TEMP/GPU gauge: shows battery temperature by default. Tap it to switch to GPU load/frequency; tap again to return. The choice persists. If the GPU nodes are unsupported, it stays on temperature.
+- FPS strip: "xx.x FPS • xx Hz". While FPS recording it turns red and shows "REC mm:ss • xx FPS". Tap the strip to start/stop FPS metrics recording. This is separate from screen video recording.
+- Performance modes: "ECO", "DEFAULT", "BALANCE", "R-BOOST".
+  * ECO - power saving; runs the psave script and the GPU eco table.
+  * DEFAULT - full restore; releases CPU frequency limits, resets the GPU, and runs the default restore script.
+  * BALANCE - balanced; runs the balance script and the GPU balance table.
+  * R-BOOST - maximum performance; runs the perf script and deliberately does not change the GPU.
+  * The active mode is shown with a colored glow. The UI starts on DEFAULT each session. Tapping the active mode does nothing. Modes are not persisted across game sessions; game exit resets the UI to DEFAULT.
+  * If a mode seems stuck after a game exits, tap another mode and then DEFAULT, or reboot. The exit reset changes the UI but may not run restore scripts.
+- Quick tools:
+  * "Clean" - runs the module cache-clear script. Fire-and-forget; no confirmation.
+  * "RAM" - runs the module RAM-flush script. Fire-and-forget.
+  * "DND" - toggles the module's Do Not Disturb script and writes the DND status. Use during competitive play.
+  * "Hz" - runs the module refresh-rate script. Use if the refresh rate is stuck.
+  * These are quick actions, not settings. They do not show a result; check the effect in the game/system.
+
+Add-on Modules page (sidebar second icon):
+- Title "ADD-ON MODULES"; subtitle "Thermal, focus & charging tools".
+- "Thermal Management" expandable card:
+  * "DEFAULT" - stock thermal limits; hint "Stock limits".
+  * "EXTREME" - maximum thermal headroom; hint "Max headroom". Use only for short benchmarks or a demanding session where you accept heat. It can make the device very hot and may shorten battery life.
+  * "LITE" - balanced thermal limit; hint "Balanced". Good for long sessions when you want steadier performance and lower heat.
+  * The app runs the module's thermal script for the chosen mode and sets flags. There is no read-back of the actual module state. The UI starts on DEFAULT each session. Tapping the active mode does nothing.
+  * Recommended: DEFAULT for normal use, LITE for long gaming sessions, EXTREME only briefly and with caution. Do not use EXTREME on a hot device or while charging.
+- "Game Focus" switch: runs the module's game-mode binary and writes on/off status. It is intended to reduce interruptions and prioritize the game; exact effects depend on the module and ROM. It resets to off each session. Recommended on for competitive play.
+- "Bypass Charging" switch: writes on/off to the bypass status file. It is a simple switch; for Auto Bypass or Auto Cut use the full Bypass Charging panel from the Quick Settings tile "RaiRin Bypass". The dashboard switch and the full panel can disagree; use one surface consistently. The dashboard switch resets to off when the game exits.
+- "Color Boost": switch plus "Saturation" slider. Same shared setting as the main dashboard Color Boost. It is global and persists across games. Recommended off or 1.0-1.2.
+
+Tools page (sidebar third icon):
+- Title "TOOLS"; subtitle "Privacy mask & aiming overlay".
+- "OverMee" card: mask switch plus a settings button. The switch reflects whether the OverMee service is actually running. The settings button opens the OverMee screen. OverMee persists independently of games and of the R-Boost online state.
+- "Custom Crosshair" expandable card:
+  * Enable switch.
+  * "PREVIEW" shows the current reticle.
+  * "STATIC" styles: Dot, Cross, Cross + Dot, T-Cross, X, Circle Dot, Brackets, Chevron, Diamond, Halo Reticle.
+  * "ANIMATED" styles: Pulse Ring, Spin Reticle, HUD Lock, Holo Scan, Heartbeat.
+  * Color palette: red, orange, yellow, green, cyan, blue, purple, white, plus a rainbow swatch with a hue slider.
+  * "Advanced" expands the sliders:
+    - "Size": 8-90, step 1. This is a radius, not a diameter.
+    - "Thickness": 0.5-8.0, step 0.5.
+    - "Center gap": 0-30, step 1. A gap larger than the size collapses the arms.
+    - "Opacity": 10-100%.
+    - "Glow": 0-100%. Layered strokes, not a blur.
+    - "Anim speed": 0.3-3.0x, step 0.1.
+    - "Offset X" / "Offset Y": -400 to 400 px, step 2. Positive X is right, positive Y is down.
+    - "Outline": adds a thin black outline at 70% opacity.
+    - "Center dot": adds a center dot; redundant for styles that already have one.
+    - "Reset to default" restores the appearance defaults but does not turn the crosshair off.
+  * Defaults: Cross, red, size 30, thickness 2.0, gap 6, opacity 90%, glow 50%, speed 1.0x, offset 0/0, outline on, center dot off.
+  * Appearance settings persist, but the enabled state is runtime-only and starts off each session.
+  * The crosshair is a non-touchable overlay. It appears in screen recordings. A static bright reticle can cause OLED burn-in; keep it small, dim, and use animation/rotation if you play for hours.
+  * Recommended: Cross or Dot, size 20-30, thickness 2, gap 6, opacity 80-90%, outline on, low glow. Use offsets only if the game's true center is not the screen center.
+- Shortcuts row: "+" opens "Select App". Up to 8 shortcuts; tap to launch, long-press to remove. There is no search. Launching uses freeform window flags when possible, with a normal launch fallback; "Injecting <name>..." is just a launch message, not code injection. The freeform flags are global and persist.
+- "X" closes the overlay. Tapping outside also closes it.
+
+OVERMEE PIXEL MASK
+
+OverMee is a privacy/burn-in pixel mask, not a performance booster. It draws a grid of fully black cells over the screen.
+- Entry points: main dashboard tools bank "OverMee", in-game overlay TOOLS page, and Quick Settings tile "OverMee". In this build the overlay entry is on the TOOLS page; the on-screen hint may still say Add-on Modules.
+- Title "OverMee"; subtitle "Pixel mask • Quick Settings toggle".
+- "Mask is on" / "Mask is off"; "ACTIVE" / "INACTIVE"; "Pixels ON"; "Grid cell size"; "Pattern"; "Rotate every".
+- "Pixels ON": 50-100%. It means the percentage of grid cells that are ON (transparent). The rest are opaque black. 100% ON makes the mask invisible. Values below 50% are blocked so the screen never becomes mostly black.
+- "Grid cell size": 1-8 px. Smaller cells look finer; larger cells are more visible.
+- "Pattern": "Uniform" or "Checkerboard". Checkerboard spreads black cells more evenly.
+- "Rotate every": 0-60 seconds, step 0.25 s. 0 shows "Static"; 60 shows "1 min". Rotation shifts the pattern phase to spread burn-in; it is not display rotation.
+- "Recommended settings" button: "Apply" sets 50% ON, 2 px cells, Checkerboard, rotate every 1 min. This is the safe default. Faster rotation redraws the full-screen mask more often, so it uses more battery; Static is the lightest and 1 min is the recommended balance.
+- Permissions: "Accessibility service" is required for true black cells; "Notifications" is optional; "Battery optimization" exemption is recommended to keep the mask alive. "Grant all permissions" walks through them.
+- Why accessibility: Android caps ordinary app overlays at 80% opacity, so black cells would be see-through. The accessibility overlay allows opaque black. The service only hosts the mask; it does not read screen content, collect events, or perform gestures.
+- Requires Android 5.1+ and the accessibility service. It does not require R-Boost to be online.
+- Only OLED panels actually stop emitting light for black pixels. On LCD, the backlight stays on, so power savings are limited.
+- Privacy is partial: it obscures the screen but cannot guarantee side-view privacy or switch individual subpixels. Use it as a burn-in reducer and casual privacy layer.
+- If the settings switch shows ON but the service is dead, check the ACTIVE/INACTIVE status or the Quick Settings tile. The settings screen may treat a persisted enabled state as ON.
+- After a force-stop (for example, clearing recents on some ROMs), Android unbinds the accessibility service but may leave it listed as enabled. Turning OverMee on again triggers an automatic root-assisted rebind; if the mask still does not return, open Accessibility settings and toggle OverMee off/on. The saved enabled state makes the mask resume automatically once accessibility reconnects.
+- Notification: "Pixel mask is on"; tap to open OverMee; stop from the tile.
+- Quick Settings tile: "OverMee"; subtitle "Mask on" or "Tap to enable". If accessibility is missing, it opens the settings.
+
+BYPASS CHARGING PANEL (QUICK SETTINGS TILE)
+
+This is a separate overlay panel, not the simple dashboard switch.
+- Quick Settings tile: "RaiRin Bypass". Tapping the tile opens the panel; it does not directly toggle charging. Tile subtitles show the current state, such as "No root", "Cut at 90% • 55%", "Auto ≥80% • 55%", "On • 55%", or "Off • 55%".
+- Panel title "Bypass Charging"; battery pill; status line; "CLOSE".
+- Modes are mutually exclusive:
+  * "Manual Bypass" / "Force bypass on now" - immediately stops battery charging and powers the phone from the charger. Reduces heat while gaming.
+  * "Auto Bypass" / "Bypass above a battery level" - slider "Bypass above" 10-100%, default 80%. When the battery reaches the threshold, bypass starts.
+  * "Auto Cut Charging" / "Stop charging at a battery level" - slider "Stop charging at" 10-99%, default 90%. Stops charging at the threshold for battery health.
+- Enabling one mode stands down the other two.
+- Status examples: "Applying…", "Root not available", "Bypass ACTIVE • charging paused", "Bypass idle", "Auto cut armed at 90%", "AUTO CUT ACTIVE • charging stopped", "Auto cut unsupported on this kernel".
+- How it works: the app writes a status/config file and the module daemon watches battery capacity; Auto Cut uses the native rairin-autocut helper. Root and kernel support are required.
+- Recommended: Auto Bypass at 80% for heat control during gaming; Auto Cut at 90% for battery longevity. Do not enable both. If the status says root not available or unsupported, the kernel/device does not support it.
+- The dashboard "Bypass Charging" switch and this panel can disagree because they use different preference paths. Pick one surface and stick to it.
+
+PER APPS INTERNET CONTROL (NET CONTROL)
+
+Screen title "PER APPS INTERNET CONTROL"; subtitle "ON = ALLOWED • OFF = BLOCKED • PER NETWORK".
+- Networks: "WI-FI", "SIM 1", "SIM 2".
+- Each listed user app has a switch per network. ON allows, OFF blocks. Default policy is allowed.
+- Master control: "CONTROL ON" / "CONTROL OFF".
+- Method chip: "VPN ▾" or "ROOT ▾"; dialog "METHOD • NON-ROOT (VPN)" or "METHOD • ROOT (IPTABLES)".
+- "SAVE" stores a snapshot of the current switches; it does not enable control.
+- "APPLY SAVED" restores the saved snapshot.
+- "ENABLE ALL" allows every listed app on every network and clears current blocks, but does not change the saved snapshot.
+- Status lines show method, state, and how many apps are blocked per network. Saved-config labels: "NO SAVED CONFIG YET • TAP SAVE TO STORE THESE SWITCHES", "UNSAVED CHANGES • LAST SAVE ...", "SAVED CONFIG • ...".
+- ROOT mode uses iptables chains. Some OEM firmware (for example some Infinix/Tecno builds) rejects it even with root; then use VPN mode.
+- VPN mode is a local black-hole VPN that only allows the selected apps. It works without root, but conflicts with any other VPN, and blocked apps see timeouts.
+- Root failure dialog: "ROOT METHOD FAILED" with "SWITCH TO NON-ROOT" / "STAY ON ROOT".
+- This is a global firewall, not a per-game performance tool. Use it to block distracting apps or apps that should not use mobile data. Do not block system/communication apps unless you understand the effect.
+- Recommended: ROOT if it works, otherwise VPN; save a known-good configuration; test one app at a time.
+
+BACKGROUND SERVICES AND ADVANCED BEHAVIOR
+
+- Booster service: hosts the overlay, FPS sampling, screen recording, and game detection. It is started by Start Game, Test Overlay, the Quick Settings tile, or boot revival.
+- Booster watchdog: can restart the service periodically (about every 15 minutes) if enabled. It is a keep-alive, not a performance feature.
+- Revive receiver: on boot or app update, restarts Net Control if it was enabled, and the booster service if it should run.
+- Idle RAM daemon: separate from the overlay; see the RAM popup.
+- Governor Guard: keeps the saved default CPU governor applied.
+- AutoCut helper: native helper for the Auto Cut Charging feature.
+- Alert service: shows module alerts as a top overlay during a game. If overlay permission is missing it asks for it. Alerts are dropped when no game is active.
+- Quick Settings tiles: "OverMee" and "RaiRin Bypass". OverMee toggles the mask or opens settings; Bypass opens the panel.
+- Notifications: booster engine (silent/low), screen recording, OverMee, Net Control, and alerts. Most are silent by design.
+
+RECOMMENDED SETTINGS BY SCENARIO
+
+Daily / normal use:
+- Engine V1 (Stable).
+- No spoof.
+- Downscale 100%.
+- Global Render Default.
+- Default Governor: stock/balanced.
+- CPU Limit Off.
+- Passive Powersave Off or On for idle battery saving.
+- Standby CPU Medium.
+- Idle RAM Maintenance Off (or 1024 MB / 15 min if needed).
+- Color Boost Off or 1.0.
+- Thermal DEFAULT.
+- OverMee Off unless you want the privacy/burn-in mask.
+
+Competitive gaming:
+- Engine V1 unless V2 is proven stable on your device.
+- Performance mode R-BOOST for maximum, BALANCE for longer sessions.
+- Thermal LITE for long sessions; DEFAULT for normal; EXTREME only short and with caution.
+- Game Focus On.
+- DND On.
+- PACING only if frame pacing is uneven.
+- Color Boost 1.0-1.2.
+- Crosshair small and dim: Cross or Dot, size 20-30, thickness 2, gap 6, opacity 80-90%, outline on, low glow.
+- Bypass Auto at 80% if the device heats while charging.
+- Downscale 90% or 80% only if the device cannot hold FPS.
+- Spoof only if the game misdetects the device.
+
+Long session / heat control:
+- BALANCE or R-BOOST with thermal LITE.
+- CPU Limit 80% or 70%.
+- Downscale 90% or 80%.
+- Color Boost off/1.0.
+- Screen record 720p/60 if recording.
+- Avoid EXTREME thermal and avoid charging while playing; use Auto Bypass at 80%.
+- Take breaks if the device becomes uncomfortable.
+
+Battery saving:
+- ECO mode.
+- Thermal LITE.
+- CPU Limit 70% or lower (accept stutter).
+- Passive Powersave On.
+- Standby CPU Medium or Battery Friendly.
+- Color Boost Off.
+- 720p/60 recording or no recording.
+- Downscale 80-90% for heavy games.
+- Idle RAM Maintenance only if idle drain is a problem.
+
+Recording:
+- 720p / AUTO / 60 FPS / Internal for stable output.
+- 1080p / 60 / 16-24 Mbps for quality.
+- 90/120 FPS only if the device and game can sustain it.
+- Use Mic only if you want commentary; Internal captures game/app audio; Mic + Int mixes both; Mute for silent video.
+- Remember: the recording includes the overlay and crosshair.
+
+Privacy / OLED burn-in:
+- OverMee 50% ON, 2 px cells, Checkerboard, rotate 1 min.
+- Keep brightness moderate; avoid static bright UI for hours.
+- OverMee is not a full privacy guarantee and only helps on OLED.
+
+TROUBLESHOOTING
+
+R-Boost says Offline:
+- The RaiRin-AI module or its daemon is not running, root may be missing, or the service was killed. Reinstall/update the module, grant root, reboot, and reopen the app. Without the module, most features cannot work.
+
+Overlay does not appear:
+- Grant "Display over other apps". Add the game to Gamelist. Tap Start Game or Test Overlay. Check that R-Boost is Online. If the handle is off-screen, restart the overlay/service.
+
+Ask RaiRin does not answer:
+- Check internet, set at least one valid Gemini API key under GAME SETTINGS -> Gemini API Keys, and try again. All keys/models may be rate-limited. The app tries multiple models and keys.
+
+/command script fails:
+- Review the script; root may be missing, the module path may be read-only, or the device may not support the command. The AI is not a sandbox; do not apply scripts you do not understand.
+
+Render change causes a black screen:
+- Wait for the screen to cycle. If it stays black, reboot and set Global Render back to Default. Try another renderer only if needed.
+
+Refresh Rate does nothing:
+- The module script or device may not support it. Try again after the game is running; if it still does not change, leave it alone.
+
+Spoof fails:
+- Root or a writable module config is required. The app verifies the read-back. Restart the game after applying. If the game misbehaves, RESET SPOOF.
+
+Downscale does not work:
+- Support depends on Android/device/game. The app force-stops the game; relaunch it. Try a milder value or 100%.
+
+Net Control VPN will not start:
+- Disconnect any other VPN. If the device blocks VPNs, switch METHOD to ROOT. Some OEM firmware rejects iptables; use the other method.
+
+Bypass does not work:
+- Root and kernel support are required. Check the panel status. If it says unsupported, the kernel does not expose the needed nodes. Do not keep toggling; use normal charging.
+
+OverMee is not truly black:
+- Enable the accessibility service; ordinary overlays are opacity-capped. Only OLED panels save power for black pixels. Check that the mask is ACTIVE.
+
+OverMee turns off after clearing recents:
+- Some ROMs force-stop the app when recents are cleared, which unbinds the accessibility service. Turn OverMee on again; the app attempts an automatic rebind. If it still fails, open Accessibility settings and toggle OverMee off/on. The saved enabled state makes the mask resume automatically once accessibility reconnects. On MIUI/HyperOS, locking R-Boost in recents and allowing autostart reduces force-stops.
+
+Screen recording fails:
+- Grant screen-capture consent again; every start needs it. Lower resolution/FPS if the encoder is overloaded. Check storage space. If audio fails, recording continues video-only.
+
+FPS Monitor has no data:
+- Start FPS recording from the in-game overlay by tapping the FPS strip. The game must be active and the daemon online. Check FPS Records afterward.
+
+Settings seem to reset:
+- Some controls are session-only: performance mode, thermal mode, Game Focus, the dashboard Bypass switch, DND UI, and the crosshair enabled state. Persisted settings include PACING, Color Boost, OverMee, crosshair appearance, screen-record settings, and shortcuts. Game exit can reset modes without running restore scripts; tap another mode then DEFAULT, or reboot.
+
+Performance got worse:
+- Turn off Engine V2, spoof, downscale, render experiments, and Color Boost. Return to DEFAULT mode, thermal DEFAULT, stock governor, CPU Limit Off. Check temperatures and FPS records. A cooler device often performs better than an aggressive mode.
+
+BEHAVIOR NOTES AND LIMITS
+
+- Global vs per-game: Spoof, Downscale, Banner, and game selection are per-game. Global Render, Color Boost, OverMee, Net Control, screen recording, and the CPU/governor/battery tweaks are global.
+- Root/module dependency: many actions are root shell commands. The UI may not show a failure if the module is missing.
+- No live state in chat: Ask RaiRin cannot read the device's current menu state or sensor values. It can explain the app and tell you where to check.
+- No conversation memory: each chat message is independent.
+- No manual theme selector: the dashboard follows the system theme.
+- No in-app permissions screen after setup: use Android settings.
+- No FPS Records entry in GAME SETTINGS: use FPS Monitor.
+- No search in Add App / Game.
+- The overlay blocks game touches while open. Close it before playing.
+- The floating handle can be dragged off-screen; restart the service if it is lost.
+- "Engine Active" is static text, not a live status.
+- The FPS/Hz strip clamps FPS to the display refresh rate plus a small tolerance, so it is a smoothed reading, not a raw frame counter.
+- The temperature gauge shows battery temperature, not SoC temperature.
+- Screen recording and the crosshair are overlays; they appear in recordings.
+- Spoofing can violate game terms; spoofing and downscaling can both cause instability. Explain the risk.
+- Thermal EXTREME and Engine V2 are aggressive; use them only when you accept the heat/stability risk.
+- The AI must never provide instructions to disable thermal protection, bypass safety limits, wipe partitions, or damage the device.
+
+GLOSSARY
+
+- R-Boost: the app and its in-game overlay.
+- RaiRin-AI: the Magisk module that provides the scripts/daemons.
+- Gamelist: packages that trigger the in-game overlay.
+- Whitelist: a superset list maintained for the module; adding a game also whitelists it.
+- Engine V1/V2: the module tuning variant; V1 stable, V2 experimental.
+- Perf modes: ECO, DEFAULT, BALANCE, R-BOOST.
+- Thermal modes: DEFAULT, LITE, EXTREME.
+- PACING: frame-pacing toggle for smoother frame delivery.
+- OverMee: the pixel-mask privacy/burn-in feature.
+- Bypass Charging: run from the charger without charging the battery, reducing heat.
+- Auto Cut: stop charging at a chosen battery percentage.
+- Net Control: per-app, per-network internet blocking.
+- FPS record: a saved session of FPS and temperature samples, with 1% low and stability.
+- 1% low: the average of the slowest 1% of frames; a stutter indicator.
+- Stability: how consistent the frame rate is; higher is smoother.

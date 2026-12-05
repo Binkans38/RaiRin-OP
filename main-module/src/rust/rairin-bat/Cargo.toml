@@ -1,0 +1,16 @@
+[package]
+name = "rairin-bat"
+version = "8.7.0"
+edition = "2021"
+authors = ["kaminarich"]
+description = "RaiRin battery and CPU cluster controller"
+
+[dependencies]
+notify = "6.1.1"
+
+[[bin]]
+name = "RaiRin-bat"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

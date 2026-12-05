@@ -1,0 +1,13 @@
+[package]
+name = "engine-main"
+version = "8.7.0"
+edition = "2021"
+authors = ["kaminarich"]
+description = "RaiRin engine service"
+
+[[bin]]
+name = "Engine-main"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

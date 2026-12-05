@@ -1,0 +1,13 @@
+[package]
+name = "flushram"
+version = "8.7.0"
+edition = "2021"
+authors = ["kaminarich"]
+description = "RaiRin memory cleanup helper"
+
+[[bin]]
+name = "flushram"
+path = "src/main.rs"
+
+[profile.release]
+strip = true

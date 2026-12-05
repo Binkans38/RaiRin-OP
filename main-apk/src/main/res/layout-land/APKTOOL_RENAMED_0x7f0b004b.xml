@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.button.MaterialButtonToggleGroup android:orientation="horizontal" android:id="@id/APKTOOL_RENAMED_0x7f080182" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:APKTOOL_RENAMED_0x7f0300ad="@id/APKTOOL_RENAMED_0x7f080180" app:APKTOOL_RENAMED_0x7f0303b3="true" app:APKTOOL_RENAMED_0x7f0303d4="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Button android:id="@id/APKTOOL_RENAMED_0x7f080180" android:layout_width="0.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100094" android:layout_weight="1.0" android:insetTop="4.0dp" android:insetBottom="4.0dp" style="?APKTOOL_RENAMED_0x7f0302cc" />
+    <Button android:id="@id/APKTOOL_RENAMED_0x7f080181" android:layout_width="0.0dp" android:text="@string/APKTOOL_RENAMED_0x7f100098" android:layout_weight="1.0" android:insetTop="4.0dp" android:insetBottom="4.0dp" style="?APKTOOL_RENAMED_0x7f0302cc" />
+</com.google.android.material.button.MaterialButtonToggleGroup>

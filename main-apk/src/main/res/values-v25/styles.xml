@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_RENAMED_0x7f110139" parent="@style/APKTOOL_RENAMED_0x7f110144" />
+    <style name="APKTOOL_RENAMED_0x7f11013a" parent="@style/APKTOOL_RENAMED_0x7f110145" />
+    <style name="APKTOOL_RENAMED_0x7f110144" parent="@android:style/Theme.Material.NoActionBar" />
+    <style name="APKTOOL_RENAMED_0x7f110145" parent="@android:style/Theme.Material.Light.NoActionBar" />
+</resources>

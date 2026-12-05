@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="#000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <VideoView android:layout_gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f0802de" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:layout_gravity="center" android:id="@id/APKTOOL_RENAMED_0x7f080156" android:layout_width="200.0dp" android:layout_height="200.0dp" android:src="@drawable/APKTOOL_RENAMED_0x7f0700d4" android:scaleType="fitCenter" android:alpha="0.0" />
+    <TextView android:textSize="12.0sp" android:textColor="#80ffffff" android:layout_gravity="center|bottom" android:id="@id/APKTOOL_RENAMED_0x7f0802ba" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="Initializing Engine..." android:fontFamily="monospace" />
+</FrameLayout>

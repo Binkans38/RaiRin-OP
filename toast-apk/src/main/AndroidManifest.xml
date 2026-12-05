@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="33" android:compileSdkVersionCodename="13" package="rairin.toast" platformBuildVersionCode="33" platformBuildVersionName="13">
+    <application android:debuggable="true" android:icon="@drawable/ic_launcher" android:label="RaiRin-Toast">
+        <activity android:label="RaiRin-Toast" android:name=".MainActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

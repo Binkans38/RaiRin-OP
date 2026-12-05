@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="?APKTOOL_RENAMED_0x7f03039f" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <gradient android:startColor="@android:color/transparent" android:endColor="@color/APKTOOL_RENAMED_0x7f050062" android:angle="0.0" android:type="radial" android:centerX="0.5" android:centerY="0.5" android:gradientRadius="50.0%" android:centerColor="@android:color/transparent" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <gradient android:startColor="@color/APKTOOL_RENAMED_0x7f050061" android:endColor="@android:color/transparent" android:angle="0.0" android:type="radial" android:centerX="0.5" android:centerY="0.22" android:gradientRadius="41.999996%" android:centerColor="@color/APKTOOL_RENAMED_0x7f05005e" />
+        </shape>
+    </item>
+</layer-list>
