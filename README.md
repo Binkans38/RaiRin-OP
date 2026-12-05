@@ -1,6 +1,6 @@
 # RaiRin-AI - Next-gen gaming module
 
-Android performance management applications, module services, and Zygisk integration.
+Don't forget to give root access to RaiRin app
 
 > [!NOTE]
 > **Listen, guys. You're in the right place.**
