@@ -1,6 +1,32 @@
-# RaiRin
+# RaiRin-AI
 
 Android performance management applications, module services, and Zygisk integration.
+
+> [!NOTE]
+> **Listen, guys. You're in the right place.**
+>
+> RaiRin-AI is now open source. This comes from a guy who doesn't believe anyone should be able to
+> control access to a module you've already paid for, then leave it switched off.
+>
+> Reverse engineering is my passion. Teaching arrogant people a lesson is my second passion. 😂
+>
+> Yeah, Kaminari, did I just turn "offline" into "online"? 🗿😂 Maybe you haven't met the real man yet!
+
+> [!TIP]
+> **To the users**
+>
+> If you've been locked out of a module you bought, like I was, or couldn't buy it for your own
+> reasons, I've got you covered. Presenting the original RaiRin module with an open-source twist.
+> The source is freely available for you to inspect and build.
+>
+> I'm not a kanger. The original credits remain intact: RaiRin's original author is **kaminarich**,
+> and third-party components retain their own credits and license terms.
+
+> [!IMPORTANT]
+> **Your module, your control**
+>
+> The goal is to keep access in your hands, without server-controlled expiry or a remote off switch.
+> Someone else's server going offline shouldn't mean losing access to a module you've paid for. 🗿
 
 ## Project structure
 
@@ -15,7 +41,7 @@ Android performance management applications, module services, and Zygisk integra
 
 ## Build
 
-Targets Android arm64, API 28 or later. The build scripts use an ARM64 Linux host,
+The project targets Android arm64 devices running API 28 or later. The build scripts use an ARM64 Linux host,
 Clang, LLD, LLVM tools, Python 3, OpenJDK 17, Apktool 3, AAPT2, zipalign, and Android
 SDK signing and DEX tools. Native components use the Android NDK r27c sysroot and
 static C++ runtime. Rust components require `aarch64-linux-android`.
@@ -39,10 +65,3 @@ bash main-module/build-zygisk.sh
 
 Application builds use `$HOME/.android/debug.keystore` unless `RAIRIN_KEYSTORE`
 is set. Signing keys are excluded. Use apksigner for release signing.
-
-## Module components
-
-CPU snapshot utilities, profile planning, and the Binder observer command interface
-are packaged separately from runtime services. Native CPU state replay, profile
-application, and Binder observer registration are not enabled in the module.
-The main application provides game detection and panel lifecycle management.
