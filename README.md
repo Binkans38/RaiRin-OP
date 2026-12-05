@@ -1,6 +1,6 @@
 # RaiRin-AI - Next-gen gaming module
 
-Don't forget to give root access to RaiRin app
+Don't forget to give root access to RaiRin app. Crash issue fixed
 
 > [!NOTE]
 > **Listen, guys. You're in the right place.**
