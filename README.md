@@ -18,6 +18,7 @@ Android performance management applications, module services, and Zygisk integra
 > If you've been locked out of a module you bought, like I was, or couldn't buy it for your own
 > reasons, I've got you covered. Presenting the original RaiRin module with an open-source twist.
 > The source is freely available for you to inspect and build.
+> Check the releases for prebuilt module & apk.
 >
 > I'm not a kanger. The original credits remain intact: RaiRin's original author is **kaminarich**,
 > and third-party components retain their own credits and license terms.
