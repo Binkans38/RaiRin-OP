@@ -1,6 +1,6 @@
 # RaiRin-AI - Next-gen gaming module
 
-Don't forget to give root access to RaiRin app. Crash issue fixed. bug: fps counter stays at 60fps even though game is running 120fps
+Don't forget to give root access to RaiRin app. 
 
 > [!NOTE]
 > **Listen, guys. You're in the right place.**
